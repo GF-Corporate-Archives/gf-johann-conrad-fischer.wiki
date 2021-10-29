@@ -3,7 +3,7 @@ Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträ
 * **Orte**: einerseits Punkte der Reiseroute von JCF, andererseits geografische Orte, die im Text erwähnt sind (unterschiedliches Tagging für Erstellen des Itinerars)
 * **Objekte**: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
 
-## Places
+## Actors
 Akteure werden standardisiert erfasst in der Akteursliste in Anton:
 <table>
   <thead>
@@ -61,8 +61,8 @@ Akteure werden standardisiert erfasst in der Akteursliste in Anton:
 </table>
 
 Zudem werden sämtliche möglichen externen Links verknüpft. Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens.
-Zwei Referenzbeispiele sind die Einträge von Christoph Jetzler (ID 7372) und Andreas Schalch (ID 7373).
+Zwei Referenzbeispiele sind die Einträge von Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372)) und Andreas Schalch (ID 7373).
 
-## Actors
+## Places
 
 ## Objects
