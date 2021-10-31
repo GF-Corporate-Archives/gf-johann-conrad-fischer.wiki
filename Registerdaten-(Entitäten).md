@@ -6,7 +6,10 @@ Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträ
 ## Actors
 Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
 #
-Referenzbeispiele sind die Einträge von Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372)), Andreas Schalch ([ID 7373](https://archives.georgfischer.com/actors/7373)) und Lateinische Schule ([ID 7375](https://archives.georgfischer.com/actors/7375)).
+Referenzbeispiele:
+* Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372))
+* Andreas Schalch ([ID 7373](https://archives.georgfischer.com/actors/7373))
+* Lateinische Schule ([ID 7375](https://archives.georgfischer.com/actors/7375))
 #
 <table>
   <thead>
@@ -70,5 +73,92 @@ Referenzbeispiele sind die Einträge von Christoph Jetzler ([ID 7372](https://ar
 </table>
 
 ## Places
+Geografische Orte und Standorte von Institutionen werden standardisiert erfasst in der [Ortsliste](https://archives.georgfischer.com/places) in Anton.
+#
+Referenzbeispiele:
+* Shoe Lane ([ID 1493](https://archives.georgfischer.com/places/1493))
+* Grossenhain ([ID 1484](https://archives.georgfischer.com/places/1484))
+* Thüringen ([ID 1481](https://archives.georgfischer.com/places/1481))
+#
+<table>
+  <thead>
+    <tr>
+      <th>Feld</th>
+      <th>Inhalt/Schreibweise</th>
+      <th>Bemerkungen</th>
+      <th>Beispiele</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Typ</td>
+      <td>Art des Ortes (Stadt, Land, Fluss, Berg etc.)</td>
+      <td>Auswahlliste</td>
+      <td>Stadt/Dorf</td>
+    </tr>
+    <tr>
+      <td>Name</td>
+      <td>[Name]</td>
+      <td>i.d.R. aktuelle Schreibweise auf Deutsch (z.B. Mailand), ausser bei auf Deutsch unbekannten Namen (z.B. Shoe Lane) // für alle Orte ausser Städte/Gemeinden (diese werden im Feld "Stadt/Gemeinde" eingetragen)</td>
+      <td>Thüringen</td>
+    </tr>
+    <tr>
+      <td>Stadt/Gemeinde</td>
+      <td>[Name]</td>
+      <td>i.d.R. aktuelle Schreibweise auf Deutsch (z.B. Mailand), ausser bei auf Deutsch unbekannten Namen (z.B. Plymouth) // für alle politisch eigenständigen Eineiten (Städte, Gemeinden, Dörfer)</td>
+      <td>Grossenhain</td>
+    </tr>
+    <tr>
+      <td>Bundesland/Kanton</td>
+      <td>[offizielle Abkürzung]</td>
+      <td>wird nur bei Orten in der Schweiz und in den USA verwendet // in anderen Ländern Anmerkung im Feld "Beschreibung"</td>
+      <td>SH</td>
+    </tr>
+    <tr>
+      <td>Land</td>
+      <td>heutige nationale Zugehörigkeit</td>
+      <td>Auswahlliste // wenn Ort über mehrere Länder wird kein Land ausgewählt (z.B. Alpen)</td>
+      <td>Deutschland</td>
+    </tr>
+    <tr>
+      <td>Adresse</td>
+      <td>heutige Postadresse</td>
+      <td>bleibt meistens leer // kann bei Standorten zur besseren Lokalisierung verwendet werden</td>
+      <td>[Ort "ETH Zürich"] Rämistrasse 101, Zürich</td>
+    </tr>
+    <tr>
+      <td>Andere Namensformen</td>
+      <td>[Name]</td>
+      <td>Name in anderen Sprachen // frühere Schreibweisen // ev. auch Abkürzungen</td>
+      <td>Milano // Thuringia</td>
+    </tr>
+    <tr>
+      <td>Beschreibung</td>
+      <td>Beschreibung von Ortstyp und Lokalisierung</td>
+      <td>v.a. relevant bei historischen Ort</td>
+      <td>[Ort "Jugoslawien"] Ehemaliger Staat auf dem Balkan</td>
+    </tr>
+    <tr>
+      <td>Quellen</td>
+      <td>bibliografische Angaben</td>
+      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
+      <td>Janelle Jenstad: Shoe Lane. In: Janelle Jenstad (Hg.). The Map of Early Modern London (Ed. 6.6). Victoria 2021. [mapoflondon.uvic.ca/edition/6.6/SHOE1.htm](https://mapoflondon.uvic.ca/edition/6.6/SHOE1.htm) [2021-10-26]</td>
+    </tr>
+    <tr>
+      <td>Kommentar</td>
+      <td>Vermerk "Reisetagebücher JCF, Tagebuch [xxxx]"</td>
+      <td>Bezug zu Onlineedition</td>
+      <td>Reisetagebücher JCF, Tagebuch 1794</td>
+    </tr>
+    <tr>
+      <td>externe Links</td>
+      <td>alle möglichen Links zu Geonames, Wikipedia etc.</td>
+      <td>Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens</td>
+      <td>...</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Objects
+
+tbd.
