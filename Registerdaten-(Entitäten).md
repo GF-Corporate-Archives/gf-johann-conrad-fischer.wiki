@@ -1,10 +1,10 @@
 Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträgen in der [Archivdatenbank des GF Konzernarchivs](https://archives.georgfischer.com/) ("**Anton**") verlinkt:
 * **Akteure**: Personen und Gesellschaften, die JCF trifft oder erwähnt
-* **Orte**: einerseits Punkte der Reiseroute von JCF, andererseits geografische Orte, die im Text erwähnt sind (unterschiedliches Tagging für Erstellen des Itinerars)
+* **Orte**: einerseits Punkte der Reiseroute von JCF, andererseits geografische Orte, die im Text erwähnt sind
 * **Objekte**: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
 
 ## Actors
-Akteure werden standardisiert erfasst in der Akteursliste in Anton:
+Akteure werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton:
 <table>
   <thead>
     <tr>
@@ -16,15 +16,15 @@ Akteure werden standardisiert erfasst in der Akteursliste in Anton:
   </thead>
   <tbody>
     <tr>
-      <td>**Akteurstyp**</td>
-      <td>Person/Körperschaft</td>
+      <td>Akteurstyp</td>
+      <td>Person oder Körperschaft</td>
       <td>Auswahlliste</td>
       <td>Person</td>
     </tr>
     <tr>
-      <td>**Name**</td>
+      <td>Name</td>
       <td>[Nachname, Vorname]</td>
-      <td>ohne akademische oder Adelstitel, ev. mit Zusatz wie "der Ältere" oder römischer Zählung // bei unterschiedlichen Schreibweisen wird die Schreibweise der GND-Normdatei übernommen</td>
+      <td>* ohne akademische oder Adelstitel * ev. mit Zusatz wie "der Ältere" oder römischer Zählung * bei unterschiedlichen Schreibweisen wird die Schreibweise der GND-Normdatei übernommen</td>
       <td>Jetzler, Christoph</td>
     </tr>
     <tr>
@@ -42,7 +42,7 @@ Akteure werden standardisiert erfasst in der Akteursliste in Anton:
     <tr>
       <td>**Geschichte**</td>
       <td>biografische Angaben</td>
-      <td>kurze Charakterisierung mit Haupttätigkeit, Verbindung zu JCF oder Grund für Erwähnung in Tagebuch</td>
+      <td>kurze Charakterisierung mit Haupttätigkeit und Verbindung zu JCF (wenn ersichtlich bzw. relevant)</td>
       <td>Professor der Mathematik und Physik am Collegium Humanitatis in Schaffhausen. Johann Conrad Fischer besuchte seine Abendkurse in Mathematik.</td>
     </tr>
     <tr>
