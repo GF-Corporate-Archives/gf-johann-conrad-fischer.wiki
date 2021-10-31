@@ -5,12 +5,12 @@ Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträ
 
 ## Actors
 Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
-#
+
 Referenzbeispiele:
 * Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372))
 * Andreas Schalch ([ID 7373](https://archives.georgfischer.com/actors/7373))
 * Lateinische Schule ([ID 7375](https://archives.georgfischer.com/actors/7375))
-#
+
 <table>
   <thead>
     <tr>
@@ -74,12 +74,12 @@ Referenzbeispiele:
 
 ## Places
 Geografische Orte und Standorte von Institutionen werden standardisiert erfasst in der [Ortsliste](https://archives.georgfischer.com/places) in Anton.
-#
+
 Referenzbeispiele:
 * Shoe Lane ([ID 1493](https://archives.georgfischer.com/places/1493))
 * Grossenhain ([ID 1484](https://archives.georgfischer.com/places/1484))
 * Thüringen ([ID 1481](https://archives.georgfischer.com/places/1481))
-#
+
 <table>
   <thead>
     <tr>
