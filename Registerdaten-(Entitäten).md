@@ -4,7 +4,10 @@ Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträ
 * **Objekte**: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
 
 ## Actors
-Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton:
+Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
+#
+Referenzbeispiele sind die Einträge von Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372)), Andreas Schalch ([ID 7373](https://archives.georgfischer.com/actors/7373)) und Lateinische Schule ([ID 7375](https://archives.georgfischer.com/actors/7375)).
+#
 <table>
   <thead>
     <tr>
@@ -24,7 +27,7 @@ Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akt
     <tr>
       <td>Name</td>
       <td>[Nachname, Vorname]</td>
-      <td>* ohne akademische oder Adelstitel // ev. mit Zusatz wie "der Ältere" oder römischer Zählung // bei unterschiedlichen Schreibweisen wird die Schreibweise der GND-Normdatei übernommen</td>
+      <td>ohne akademische oder Adelstitel // ev. mit Zusatz wie "der Ältere" oder römischer Zählung // bei unterschiedlichen Schreibweisen wird die Schreibweise der GND-Normdatei übernommen</td>
       <td>Jetzler, Christoph</td>
     </tr>
     <tr>
@@ -48,7 +51,7 @@ Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akt
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
-      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen ([GFA 30](https://archives.georgfischer.com/objects/12319))</td>
+      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30)</td>
       <td>Schaffhauser Biographien Band IV 58 (1981) S. 260-265. // Max Ruh: Die Briefe Johann Conrad Fischers an Heinrich Zschokke. In: Schaffhauser Beiträge zur Geschichte, 64 (1987), S. 23-54. // Johann Conrad Fischer: Tagebücher 1773-1854. Bearbeitet von Karl Schib. Schaffhausen 1951. Seite 5.</td>
     </tr>
     <tr>
@@ -57,12 +60,14 @@ Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akt
       <td>Bezug zu Onlineedition</td>
       <td>Reisetagebücher JCF, Tagebuch 1794</td>
     </tr>
+    <tr>
+      <td>externe Links</td>
+      <td>alle möglichen Links zu GND, Wikipedia etc.</td>
+      <td>Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens</td>
+      <td>...</td>
+    </tr>
   </tbody>
 </table>
-
-Zudem werden sämtliche möglichen externen Links verknüpft. Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens.
-#
-Referenzbeispiele sind die Einträge von Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372)), Andreas Schalch ([ID 7373](https://archives.georgfischer.com/actors/7373)) und Lateinische Schule ([ID 7375](https://archives.georgfischer.com/actors/7375)).
 
 ## Places
 
