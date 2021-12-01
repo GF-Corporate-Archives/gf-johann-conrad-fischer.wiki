@@ -4,6 +4,11 @@ Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträ
 * **Keywords/Terms**: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
 
 ## Actors
+
+Im Text:
+```xml
+<persName ref="gfa-actors-7372"></persName>
+```
 Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
 
 Referenzbeispiele:
@@ -73,6 +78,11 @@ Referenzbeispiele:
 </table>
 
 ## Places
+Im Text:
+```xml
+<placeName ref="gfa-places-1493">Shoe Lane</placeName>
+```
+
 Geografische Orte und Standorte von Institutionen werden standardisiert erfasst in der [Ortsliste](https://archives.georgfischer.com/places) in Anton.
 
 Referenzbeispiele:
@@ -159,6 +169,13 @@ Referenzbeispiele:
   </tbody>
 </table>
 
-## Terms
+## Keywords/Terms
+
+Im Text und bei der ID "term":
+```xml
+<term ref="gfa-terms-8386">Kaiserkrönung Franz II.</term>
+```
+
+Objekte, Ereignisse... werden standardisiert erfasst in der [Keywordliste](https://archives.georgfischer.com/keywords) in Anton.
 
 tbd.
