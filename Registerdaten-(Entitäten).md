@@ -1,7 +1,7 @@
 Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträgen in der [Archivdatenbank des GF Konzernarchivs](https://archives.georgfischer.com/) ("**Anton**") verlinkt:
 * **Akteure**: Personen und Gesellschaften, die JCF trifft oder erwähnt
 * **Orte**: einerseits Punkte der Reiseroute von JCF, andererseits geografische Orte, die im Text erwähnt sind
-* **Terms**: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
+* **Keywords/Terms**: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
 
 ## Actors
 Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
