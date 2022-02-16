@@ -6,7 +6,7 @@ Der Tagebuch-Text wird im TEI durch folgende Commands Strukturiert:
 
 **Header**
 
-<p><teiHeader></teiHeader></p>
+""<teiHeader></teiHeader>""
 Bezeichnet Anfang und Ende des Headers.
 
 **Text**
