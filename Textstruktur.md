@@ -60,13 +60,13 @@ Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag d
 
 Bezeichnet Anfang und Ende eines Reisetages. 
 
-## Allgemeine Struktur-Elemente
+## Text-Struktur-Elemente
 
 **Einteilung** 
 
 `<div></div>` 
 
-Bezeichnet Anfang und Ende einer Einteilung. Kann mit `type=""? spezifiziert werden. 
+Bezeichnet Anfang und Ende einer Einteilung. Kann mit `type=""` spezifiziert werden. 
 
 **Seitenumbruch** 
  
@@ -80,37 +80,64 @@ Bezeichnet Anfang und Ende einer Einteilung, wobei `n="x"` für die Seitenzahl d
 
 Bezeichnet Anfang und Ende eines Paragraphen.
 
+**Anmerkungen**
+
+Die Textcodierung ist gegenüber der Vorlage Paragraphengenau aber nicht nicht Zeilengenau. 
+
+
+## Text-Darstellungs-Elemente
+
 **Überschrift** 
  
 `<head></head>`
 
 Bezeichnet Anfang und Ende einer Überschrift.
 
-**Anmerkungen**
+**Anmerkungen** 
 
-Die Textcodierung ist gegenüber der Vorlage Paragraphengenau aber nicht nicht Zeilengenau. 
+Hier am Beispiel einer Fussnote: 
+ 
+`<note n="*" type="original" place="bottom"></note>`
+
+Bezeichnet Anfang und Ende einer Fussnote, wobei `n="x"` das Anmerkungszeichen im Text identifiziert, `type="original"` die Wiedergabe einer Original-Fussnote aus der Textvorlage andeutet, und `place="bottom"` die Anmerkung in der Fusszeile der Seite verortet. 
+
+**Grafik** 
+ 
+`<figure xml:id="fig1"><graphic url="images/JCF1794_1_Bohrkopf"/><figDesc></figDesc></figure>` 
+
+Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifiziert die Figur. `graphic url="images/JCF1794_1_Bohrkopf"/>` stellt die Verknüpfung zur grafischen Datei her. `<figDesc></figDesc>` bezeichnet eine allfällige Grafik-Beschreibunng.
 
 
-## Text-Darstellung
+## Verweise
 
-### Sternchen
+**Ortsverweis**
 
-Note N=* type=orignal 
+**Personenverweis**
 
+**Sachverweis**
 
-### Figuren im Text
+**Querverweise** 
+ 
+`<ref type="cross" target="x"></ref>.` 
+
+Bezeichnet Anfang und Ende eines Querverweises, wobei `target="x"`das Objekt des Verweises identifiziert. 
 
 
 ## Inhaltliche Auszeichnungen
 
-### Bemerkungen
+### Anmerkungen
 
-<note>
+`<note></note>`
 
-### Zeitangaben
+Bezeichnet Anfang und Ende einer Anmerkung.
 
-Es werden unter
-date type=“travelday" !!!
+### Datumsangaben  
+  
+`<date when="x"></date>` 
+
+Bezeichnet Anfang und Ende einer Datumsangabe, wobei `when="x"` das Datum im Format yyyy-mm-dd spezifiziert. 
+ 
+Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="travelday"`gekennzeichnet. 
 
 ### Personennamen
 
@@ -124,8 +151,6 @@ Beispiel:  "Bronzeskulpturen im Garten": Künstler Adriaen De Vries wird NICHT e
 
 
 ### Ortsnamen
-
-**Bemerkungen:** 
 
 Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, oder um Unklarheiten zu vermindern. 
 Beispiel: S. 40: "Der letztverstorbene König"
@@ -142,7 +167,7 @@ Beispiel: Jakobskirche (Stockholm)
 
 Die Ortsnamen werden Modernisiert: 
 
-Beispiel: Östermalm, Stockholm
+Beispiel: Östermalm, Stockholm 
 
 Ehemals unabhängige Ortschaften, die mittlerweile anderen Ortschaften eingegliedert wurden, werden als Stadtteil der Heutigen Ortschaft aufgeführt. 
 
