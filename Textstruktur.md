@@ -110,11 +110,25 @@ Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifizi
 
 ## Verweise
 
-**Ortsverweis**
+**Ortsverweis** 
+ 
+`<placeName ref="gfa-places-142"></placeName>` 
 
-**Personenverweis**
+Bezeichnet Anfang und Ende eines Querverweises, wobei `ref="gfa-places-x">` die Verknüpfung mit dem Ortseintrag auf Anton herstellt. 
 
-**Sachverweis**
+Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"`gekennzeichnet. 
+
+**Personenverweis** 
+ 
+`<persName ref="gfa-actors-x"></persName>` 
+
+Bezeichnet Anfang und Ende eines Personenverweises, wobei `ref="gfa-actors-x">` die Verknüpfung mit dem Personeneintrag auf Anton herstellt. 
+
+**Sachverweis** 
+ 
+`<term ref="gfa-keywords-x"></term>`
+
+Bezeichnet Anfang und Ende eines Sachverweises, wobei `ref="gfa-keywords-x">` die Verknüpfung mit dem Sacheintrag auf Anton herstellt. 
 
 **Querverweise** 
  
@@ -123,7 +137,7 @@ Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifizi
 Bezeichnet Anfang und Ende eines Querverweises, wobei `target="x"`das Objekt des Verweises identifiziert. 
 
 
-## Inhaltliche Auszeichnungen
+## Inhaltliche Angaben
 
 ### Anmerkungen
 
@@ -139,7 +153,7 @@ Bezeichnet Anfang und Ende einer Datumsangabe, wobei `when="x"` das Datum im For
  
 Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="travelday"`gekennzeichnet. 
 
-### Personennamen
+### Personangaben
 
 Die Personennamen folgen der Schreibweise der DNB oder des HLS. 
 
@@ -150,7 +164,7 @@ Personen werden nur aufgeführt wenn im Text direkt auf sie verwiesen wird.
 Beispiel:  "Bronzeskulpturen im Garten": Künstler Adriaen De Vries wird NICHT erwähnt
 
 
-### Ortsnamen
+### Ortsangaben
 
 Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, oder um Unklarheiten zu vermindern. 
 Beispiel: S. 40: "Der letztverstorbene König"
@@ -182,7 +196,7 @@ Inseln werden unter ? verzeichnet.
 Orte im Itinerar von Johann Conrad Fischer werden mit type="itinerar" gekennzeichnet. 
 
 
-### Schlagworte
+### Sachangaben
 
 Es werden die Schlagworte folgendermassen unterschieden:
 
