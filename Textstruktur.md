@@ -116,7 +116,7 @@ Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifizi
 
 Bezeichnet Anfang und Ende eines Querverweises, wobei `ref="gfa-places-x">` die Verknüpfung mit dem Ortseintrag auf Anton herstellt. 
 
-Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"`gekennzeichnet. 
+Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"` gekennzeichnet. 
 
 **Personenverweis** 
  
@@ -139,13 +139,13 @@ Bezeichnet Anfang und Ende eines Querverweises, wobei `target="x"`das Objekt des
 
 ## Inhaltliche Angaben
 
-### Anmerkungen
+**Anmerkungen**
 
 `<note></note>`
 
 Bezeichnet Anfang und Ende einer Anmerkung.
 
-### Datumsangaben  
+**Datumsangaben**  
   
 `<date when="x"></date>` 
 
@@ -153,18 +153,19 @@ Bezeichnet Anfang und Ende einer Datumsangabe, wobei `when="x"` das Datum im For
  
 Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="travelday"`gekennzeichnet. 
 
-### Personangaben
+**Personangaben**
 
 Die Personennamen folgen der Schreibweise der DNB oder des HLS. 
 
 Bei Regenten werden die Namen folgendermassen wiedergegeben: 
 
-Personen werden nur aufgeführt wenn im Text direkt auf sie verwiesen wird.
+Beispiel: Gustav III. (Schweden)
 
-Beispiel:  "Bronzeskulpturen im Garten": Künstler Adriaen De Vries wird NICHT erwähnt
+Auf Personen wird nur verwiesen wenn sie im Text direkt ("Gustav III.", "Hr. Plageman")  oder indirekt ("der letztverstorbene König", "Er", etc. genannt werden.
 
+Beispiel: "Nicht weit von dem Eingänge stösst man sogleich auf die berühmte Gruppe des Laocoon": Es wird ein Sachverweis getätigt, aber keinen Personenverweis auf den Künstler. 
 
-### Ortsangaben
+**Ortsangaben**
 
 Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, oder um Unklarheiten zu vermindern. 
 Beispiel: S. 40: "Der letztverstorbene König"
@@ -178,10 +179,9 @@ Kirchennamen werden mit dem Ortsnamen spezifiziert.
 
 Beispiel: Jakobskirche (Stockholm)
 
-
 Die Ortsnamen werden Modernisiert: 
 
-Beispiel: Östermalm, Stockholm 
+Beispiel: Ladugårdslandet statt Östermalm 
 
 Ehemals unabhängige Ortschaften, die mittlerweile anderen Ortschaften eingegliedert wurden, werden als Stadtteil der Heutigen Ortschaft aufgeführt. 
 
@@ -191,12 +191,7 @@ Brücken werden unter der Kategorie "Fleck, Gebäude, Hof" verzeichnet.
 
 Inseln werden unter ? verzeichnet.
 
-**Itinerar vs Genannte Orte:**
-
-Orte im Itinerar von Johann Conrad Fischer werden mit type="itinerar" gekennzeichnet. 
-
-
-### Sachangaben
+**Sachangaben**
 
 Es werden die Schlagworte folgendermassen unterschieden:
 
@@ -207,7 +202,7 @@ Es werden die Schlagworte folgendermassen unterschieden:
 * Verfahren, Prozess, Technik 
 * anderes/diverses
 
-### Weiteres
+## Weiteres
 
 Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: 
 
