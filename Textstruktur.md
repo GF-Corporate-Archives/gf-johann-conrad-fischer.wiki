@@ -52,10 +52,10 @@ Bezeichnet Anfang und Ende eines Reisetages.
 
 ## Allgemeine Struktur-Elemente
 
-**Einteilung**
-#
-`<div></div>`
-#
+**Einteilung** 
+
+`<div></div>` 
+
 Bezeichnet Anfang und Ende einer Einteilung. 
 
 **Seitenumbruch**
