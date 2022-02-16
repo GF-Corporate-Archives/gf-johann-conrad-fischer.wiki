@@ -29,9 +29,9 @@ Bezeichnet Anfang und Ende des Textvorsatzes.
 Bezeichnet Anfang und Ende des Textkörpers.
 
 ## Textvorsatz-Struktur 
- 
-**Titelblatt**   
-  
+
+**Titelblatt**
+
 <titlePage></titlePage>
 Bezeichnet Anfang und Ende des Titelblattes. 
 
