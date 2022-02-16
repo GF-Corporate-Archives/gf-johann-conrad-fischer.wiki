@@ -159,33 +159,35 @@ Die Personennamen folgen der Schreibweise der DNB oder des HLS.
 
 Bei Regenten werden die Namen folgendermassen wiedergegeben: 
 
-Beispiel: Gustav III. (Schweden)
+_Beispiel: Gustav III. (Schweden)_
 
 Auf Personen wird nur verwiesen wenn sie im Text direkt ("Gustav III.", "Hr. Plageman")  oder indirekt ("der letztverstorbene König", "Er", etc. genannt werden.
 
-Beispiel: "Nicht weit von dem Eingänge stösst man sogleich auf die berühmte Gruppe des Laocoon": Es wird ein Sachverweis getätigt, aber keinen Personenverweis auf den Künstler. 
+_Beispiel: "Nicht weit von dem Eingänge stösst man sogleich auf die berühmte Gruppe des Laocoon": Es wird ein Sachverweis getätigt, aber keinen Personenverweis auf den Künstler. _
 
 **Ortsangaben**
 
 Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, oder um Unklarheiten zu vermindern. 
-Beispiel: S. 40: "Der letztverstorbene König"
+
+_Beispiel: S. 40: "Der letztverstorbene König"_
 
 Bei einer Auflistung von Ortschaften, wovon einige schon genannt wurden, andere zum ersten mal erscheinen, werden alle Orte nochmals markiert.  
 
 Adjektivische Ortsnamen werden nicht gekennzeichnet.
-Beispiel: "Sachsen" vs. "als wahrer sächsischer Patriot"
+
+_Beispiel: "Sachsen" vs. "als wahrer sächsischer Patriot"_
 
 Kirchennamen werden mit dem Ortsnamen spezifiziert. 
 
-Beispiel: Jakobskirche (Stockholm)
+_Beispiel: Jakobskirche (Stockholm)_
 
 Die Ortsnamen werden Modernisiert: 
 
-Beispiel: Ladugårdslandet statt Östermalm 
+_Beispiel: Ladugårdslandet statt Östermalm _
 
 Ehemals unabhängige Ortschaften, die mittlerweile anderen Ortschaften eingegliedert wurden, werden als Stadtteil der Heutigen Ortschaft aufgeführt. 
 
-Beispiel: Travemünde (Lübeck)
+_Beispiel: Travemünde (Lübeck)_
 
 Brücken werden unter der Kategorie "Fleck, Gebäude, Hof" verzeichnet. 
 
