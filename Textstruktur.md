@@ -1,0 +1,98 @@
+# Text-Struktur
+
+Der Tagebuch-Text wird im TEI durch folgende Commands Strukturiert: 
+
+## Gesamtstruktur
+
+## Text-Struktur 
+
+Der Text wird hierarchisch in folgende Elemente eingeteilt: 
+
+* 
+
+Die Textcodierung ist also nicht Zeilengenau. 
+Die Reisedaten werden unterschieden, siehe unten. 
+
+
+## Text-Darstellung
+
+### Sternchen
+
+Note N=* type=orignal 
+
+
+### Figuren im Text
+
+
+## Inhaltliche Auszeichnungen
+
+### Bemerkungen
+
+<note>
+
+### Daten
+
+Es werden unter
+date type=“travelday" !!!
+
+### Personennamen
+
+Die Personennamen folgen der Schreibweise der DNB oder des HLS. 
+
+Bei Regenten werden die Namen folgendermassen wiedergegeben: 
+
+Personen werden nur aufgeführt wenn im Text direkt auf sie verwiesen wird.
+
+Beispiel:  "Bronzeskulpturen im Garten": Künstler Adriaen De Vries wird NICHT erwähnt
+
+
+### Ortsnamen
+
+**Bemerkungen:** 
+
+Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, oder um Unklarheiten zu vermindern. 
+Beispiel: S. 40: "Der letztverstorbene König"
+
+Bei einer Auflistung von Ortschaften, wovon einige schon genannt wurden, andere zum ersten mal erscheinen, werden alle Orte nochmals markiert.  
+
+Adjektivische Ortsnamen werden nicht gekennzeichnet.
+Beispiel: "Sachsen" vs. "als wahrer sächsischer Patriot"
+
+Kirchennamen werden mit dem Ortsnamen spezifiziert. 
+
+Beispiel: Jakobskirche (Stockholm)
+
+
+Die Ortsnamen werden Modernisiert: 
+
+Beispiel: Östermalm, Stockholm
+
+Ehemals unabhängige Ortschaften, die mittlerweile anderen Ortschaften eingegliedert wurden, werden als Stadtteil der Heutigen Ortschaft aufgeführt. 
+
+Beispiel: Travemünde (Lübeck)
+
+Brücken werden unter der Kategorie "Fleck, Gebäude, Hof" verzeichnet. 
+
+Inseln werden unter ? verzeichnet.
+
+**Itinerar vs Genannte Orte:**
+
+Orte im Itinerar von Johann Conrad Fischer werden mit type="itinerar" gekennzeichnet. 
+
+
+### Schlagworte
+
+Es werden die Schlagworte folgendermassen unterschieden:
+
+* Ereignis
+* Objekt
+* Masseinheit, Währung
+* Sammlung, Kunstwerk
+* Verfahren, Prozess, Technik 
+* anderes/diverses
+
+### Weiteres
+
+Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: 
+
+
