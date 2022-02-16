@@ -4,13 +4,43 @@ Der Tagebuch-Text wird im TEI durch folgende Commands Strukturiert:
 
 ## Gesamtstruktur
 
+**Header**
+
+<teiHeader></teiHeader>
+Bezeichnet Anfang und Ende des Headers.
+
+**Text**
+
+<text></text>
+Bezeichnet Anfang und Ende des Textes.
+
 ## Text-Struktur 
 
-Der Text wird hierarchisch in folgende Elemente eingeteilt: 
+Der Text wird in folgende Elemente eingeteilt: 
 
-* 
+**Textvorsatz**
+
+<front></front>
+Bezeichnet Anfang und Ende des Textvorsatzes.
+
+**Textkörper**
+
+<body></body>
+Bezeichnet Anfang und Ende des Textkörpers.
+
+## Textvorsatz-Struktur
+
+**Titelblatt**
+
+**Widmung**
+
+**Vorwort**
+
+## Textkörper-Struktur
+
 
 Die Textcodierung ist also nicht Zeilengenau. 
+
 Die Reisedaten werden unterschieden, siehe unten. 
 
 
