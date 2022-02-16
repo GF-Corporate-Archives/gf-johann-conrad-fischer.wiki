@@ -6,7 +6,7 @@ Der Tagebuch-Text wird im TEI durch folgende Commands Strukturiert:
 
 **Header**
 
-> <teiHeader></teiHeader>
+<teiHeader></teiHeader>
 Bezeichnet Anfang und Ende des Headers.
 
 **Text**
@@ -32,11 +32,31 @@ Bezeichnet Anfang und Ende des Textkörpers.
 
 **Titelblatt**
 
+<titlePage></titlePage>
+Bezeichnet Anfang und Ende des Titelblattes. 
+
 **Widmung**
+<div type="dedication"></div>
+Bezeichnet Anfang und Ende des Titels. 
 
 **Vorwort**
+<div type="preface"></div>
+Bezeichnet Anfang und Ende des Votsords. 
 
 ## Textkörper-Struktur
+
+
+## Allgemeine Struktur-Elemente
+
+**Einteilung**
+
+**Seitenumbruch**
+
+**Paragraph**
+
+**Überschrift**
+
+
 
 
 Die Textcodierung ist also nicht Zeilengenau. 
