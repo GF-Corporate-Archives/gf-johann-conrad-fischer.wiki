@@ -183,7 +183,7 @@ _Beispiel: Jakobskirche (Stockholm)_
 
 Die Ortsnamen werden Modernisiert: 
 
-_Beispiel: Ladugårdslandet statt Östermalm _
+_Beispiel: Ladugårdslandet statt Östermalm_
 
 Ehemals unabhängige Ortschaften, die mittlerweile anderen Ortschaften eingegliedert wurden, werden als Stadtteil der Heutigen Ortschaft aufgeführt. 
 
