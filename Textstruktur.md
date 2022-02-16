@@ -7,11 +7,13 @@ Der Tagebuch-Text wird im TEI durch folgende Commands Strukturiert:
 **Header** 
  
 `<teiHeader></teiHeader>` 
+ 
 Bezeichnet Anfang und Ende des Headers.
 
 **Text** 
  
 `<text></text>` 
+
 Bezeichnet Anfang und Ende des Textes.
 
 ## Text-Struktur  
@@ -20,34 +22,42 @@ Der Text wird in folgende Elemente eingeteilt:
 
 **Textvorsatz** 
  
-`<front></front>`  
+`<front></front>` 
+
 Bezeichnet Anfang und Ende des Textvorsatzes.
 
 **Textkörper** 
  
-`<body></body>`
+`<body></body>` 
+
 Bezeichnet Anfang und Ende des Textkörpers.
 
 ## Textvorsatz-Struktur 
 
-**Titelblatt**
+**Titelblatt** 
+ 
+`<titlePage></titlePage>`
 
-<titlePage></titlePage>
 Bezeichnet Anfang und Ende des Titelblattes. 
 
-**Widmung**
-<div type="dedication"></div>
+**Widmung**  
+ 
+`<div type="dedication"></div>` 
+
 Bezeichnet Anfang und Ende des Titels. 
 
-**Vorwort**
-<div type="preface"></div>
-Bezeichnet Anfang und Ende des Votsords. 
+**Vorwort** 
+ 
+`<div type="preface"></div>` 
+
+Bezeichnet Anfang und Ende des Vorwortes. 
 
 ## Textkörper-Struktur
 
-Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag das Hauptelement der Textkörper-Struktur.
+Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag das Hauptelement der Textkörper-Struktur. 
+ 
+`<div type="day"></div>`
 
-<div type="day"></div>
 Bezeichnet Anfang und Ende eines Reisetages. 
 
 ## Allgemeine Struktur-Elemente
@@ -56,21 +66,29 @@ Bezeichnet Anfang und Ende eines Reisetages.
 
 `<div></div>` 
 
-Bezeichnet Anfang und Ende einer Einteilung. 
+Bezeichnet Anfang und Ende einer Einteilung. Kann mit `type=""? spezifiziert werden. 
 
-**Seitenumbruch**
-<
+**Seitenumbruch** 
+ 
+`<pb n="x" facs="https://www.e-rara.ch/ebs/content/zoom/x"/>` 
 
-**Paragraph**
+Bezeichnet Anfang und Ende einer Einteilung, wobei `n="x"` für die Seitenzahl der neu beginnenden Seite steht, und `facs="https://www.e-rara.ch/ebs/content/zoom/x"` die Verknüpfung zur entsprechenden Seite auf e-rara darstellt.
 
-**Überschrift**
+**Paragraph** 
+ 
+`<p></p>` 
 
+Bezeichnet Anfang und Ende eines Paragraphen.
 
+**Überschrift** 
+ 
+`<head></head>`
 
+Bezeichnet Anfang und Ende einer Überschrift.
 
-Die Textcodierung ist also nicht Zeilengenau. 
+**Anmerkungen**
 
-Die Reisedaten werden unterschieden, siehe unten. 
+Die Textcodierung ist gegenüber der Vorlage Paragraphengenau aber nicht nicht Zeilengenau. 
 
 
 ## Text-Darstellung
