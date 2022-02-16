@@ -45,6 +45,10 @@ Bezeichnet Anfang und Ende des Votsords.
 
 ## Textkörper-Struktur
 
+Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag das Hauptelement der Textkörper-Struktur.
+
+<div type="day"></div>
+Bezeichnet Anfang und Ende eines Reisetages. 
 
 ## Allgemeine Struktur-Elemente
 
@@ -80,7 +84,7 @@ Note N=* type=orignal
 
 <note>
 
-### Daten
+### Zeitangaben
 
 Es werden unter
 date type=“travelday" !!!
