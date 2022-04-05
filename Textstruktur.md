@@ -134,7 +134,7 @@ Bezeichnet Anfang und Ende eines Sachverweises, wobei `ref="gfa-keywords-x">` di
  
 `<ref type="cross" target="x"></ref>.` 
 
-Bezeichnet Anfang und Ende eines Querverweises, wobei `target="x"`das Objekt des Verweises identifiziert. 
+Bezeichnet Anfang und Ende eines Querverweises im Text, wobei `target="x"`das Objekt des Verweises identifiziert. 
 
 
 ## Inhaltliche Angaben
