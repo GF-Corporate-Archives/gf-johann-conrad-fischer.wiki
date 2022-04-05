@@ -107,6 +107,9 @@ Bezeichnet Anfang und Ende einer Fussnote, wobei `n="x"` das Anmerkungszeichen i
 
 Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifiziert die Figur. `graphic url="images/JCF1794_1_Bohrkopf"/>` stellt die Verknüpfung zur grafischen Datei her. `<figDesc></figDesc>` bezeichnet eine allfällige Grafik-Beschreibunng.
 
+**Marginalia**
+
+
 
 ## Verweise
 
