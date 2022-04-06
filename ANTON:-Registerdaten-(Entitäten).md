@@ -248,3 +248,7 @@ Referenzbeispiele:
 
 ### Verlinken von Bildern
 
+### Allgemeine Richtlinien für Einträge im Feld "Beschreibung"
+
+### Allgemeine Richtlinien für Bibliographische Angaben 
+
