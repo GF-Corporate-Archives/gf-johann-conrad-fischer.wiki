@@ -220,13 +220,13 @@ Referenzbeispiele:
     <tr>
       <td>Beschreibung (en)</td>
       <td>Beschreibung des Keywords auf Englisch</td>
-      <td>>Bei Kunstwerken: Typ des Kunstwerkes, Name des Kunstschaffenden, Datum der Fertigstellung, gegenwärtiger Standort // Bei allen anderen Kategorien: knapper Beschreib in vollständigen Sätzen</td>
+      <td>Bei Kunstwerken: Typ des Kunstwerkes, Name des Kunstschaffenden, Datum der Fertigstellung, gegenwärtiger Standort // Bei allen anderen Kategorien: knapper Beschreib in vollständigen Sätzen</td>
       <td>Marble sculpture by Johan Tobias Sergel (1787). The sculpture has since 1866 been located at the National Museum in Stockholm.</td>
     </tr>
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
-      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
+      <td>Bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
       <td>Carl Wilhelm Scheele: "Om Brunsten, eller Magnesia, och dess Egenskaper" in Kongliga Vetenskaps Academiens Handlingar 1774: S. 89–116, 177–94. Permalink: [hathitrust.org](https://hdl.handle.net/2027/mdp.39015039452910)</td>
     </tr>
     <tr>
