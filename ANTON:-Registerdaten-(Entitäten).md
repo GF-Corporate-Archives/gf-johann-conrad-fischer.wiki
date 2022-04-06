@@ -179,3 +179,8 @@ Im Text und bei der ID "term":
 Objekte, Ereignisse... werden standardisiert erfasst in der [Keywordliste](https://archives.georgfischer.com/keywords) in Anton.
 
 tbd.
+
+## Allgemeines
+
+# Verlinken von Bildern
+
