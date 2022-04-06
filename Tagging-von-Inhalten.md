@@ -1,6 +1,0 @@
-...folgt
-
-*Places
-*Personen
-*Events
-*...
