@@ -178,7 +178,10 @@ Im Text und bei der ID "term":
 
 Objekte, Ereignisse... werden standardisiert erfasst in der [Keywordliste](https://archives.georgfischer.com/keywords) in Anton.
 
-tbd.
+Referenzbeispiele:
+* Amor and Psyche von Sergel ([ID 8395](https://archives.georgfischer.com/keywords/8395 ))
+* dephlogistierte Salzsäure ([ID 8405](https://archives.georgfischer.com/keywords/8405))
+* Kaiserkrönung Franz II. (HRR) ([ID 8386](https://archives.georgfischer.com/keywords/8386 ))
 
 ## Allgemeines
 
