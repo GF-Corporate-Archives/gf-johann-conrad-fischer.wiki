@@ -1,6 +1,6 @@
 ## Externe Kontakte & Anfragen 
 
-# TB 1794:
+### TB 1794:
 
 - Yngve Axelsson: Bibliothekar bei Jernkontoret (Swedish iron and steel producers' association); Angaben zu Charles Apelquist (Id:7410), Johan Elvius (Id:7415)  
 
