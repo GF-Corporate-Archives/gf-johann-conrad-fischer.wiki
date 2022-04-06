@@ -193,6 +193,74 @@ Referenzbeispiele:
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>Typ</td>
+      <td>Art des Keywords (Ereignis, Objekt, Masseinheit, Verfahren, etc.)</td>
+      <td>Auswahlliste</td>
+      <td>Sammlung, Kunstwerk</td>
+    </tr>
+    <tr>
+      <td>Label (de)</td>
+      <td>[Name]</td>
+      <td>Bei Kunstwerken: [Titel des Kunstwerks] von [Nachnahme des Kunstschaffenden]</td>
+      <td>Amor und Psyche von Sergel</td>
+    </tr>
+    <tr>
+      <td>Stadt/Gemeinde</td>
+      <td>[Name]</td>
+      <td>i.d.R. aktuelle Schreibweise auf Deutsch (z.B. Mailand), ausser bei auf Deutsch unbekannten Namen (z.B. Plymouth) // für alle politisch eigenständigen Eineiten (Städte, Gemeinden, Dörfer)</td>
+      <td>Grossenhain</td>
+    </tr>
+    <tr>
+      <td>Bundesland/Kanton</td>
+      <td>[offizielle Abkürzung]</td>
+      <td>wird nur bei Orten in der Schweiz und in den USA verwendet // in anderen Ländern Anmerkung im Feld "Beschreibung"</td>
+      <td>SH</td>
+    </tr>
+    <tr>
+      <td>Land</td>
+      <td>heutige nationale Zugehörigkeit</td>
+      <td>Auswahlliste // wenn Ort über mehrere Länder wird kein Land ausgewählt (z.B. Alpen)</td>
+      <td>Deutschland</td>
+    </tr>
+    <tr>
+      <td>Adresse</td>
+      <td>heutige Postadresse</td>
+      <td>bleibt meistens leer // kann bei Standorten zur besseren Lokalisierung verwendet werden</td>
+      <td>[Ort "ETH Zürich"] Rämistrasse 101, Zürich</td>
+    </tr>
+    <tr>
+      <td>Andere Namensformen</td>
+      <td>[Name]</td>
+      <td>Name in anderen Sprachen // frühere Schreibweisen // ev. auch Abkürzungen</td>
+      <td>Milano // Thuringia</td>
+    </tr>
+    <tr>
+      <td>Beschreibung</td>
+      <td>Beschreibung von Ortstyp und Lokalisierung</td>
+      <td>v.a. relevant bei historischen Ort</td>
+      <td>[Ort "Jugoslawien"] Ehemaliger Staat auf dem Balkan</td>
+    </tr>
+    <tr>
+      <td>Quellen</td>
+      <td>bibliografische Angaben</td>
+      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
+      <td>Janelle Jenstad: Shoe Lane. In: Janelle Jenstad (Hg.). The Map of Early Modern London (Ed. 6.6). Victoria 2021. [mapoflondon.uvic.ca/edition/6.6/SHOE1.htm](https://mapoflondon.uvic.ca/edition/6.6/SHOE1.htm) [2021-10-26]</td>
+    </tr>
+    <tr>
+      <td>Kommentar</td>
+      <td>Vermerk "Reisetagebücher JCF, Tagebuch [xxxx]"</td>
+      <td>Bezug zu Onlineedition</td>
+      <td>Reisetagebücher JCF, Tagebuch 1794</td>
+    </tr>
+    <tr>
+      <td>externe Links</td>
+      <td>alle möglichen Links zu Geonames, Wikipedia etc.</td>
+      <td>Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens</td>
+      <td>...</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Allgemeines
 
