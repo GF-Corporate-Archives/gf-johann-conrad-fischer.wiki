@@ -206,10 +206,10 @@ Referenzbeispiele:
       <td>Amor und Psyche von Sergel</td>
     </tr>
     <tr>
-      <td>Stadt/Gemeinde</td>
-      <td>[Name]</td>
-      <td>i.d.R. aktuelle Schreibweise auf Deutsch (z.B. Mailand), ausser bei auf Deutsch unbekannten Namen (z.B. Plymouth) // für alle politisch eigenständigen Eineiten (Städte, Gemeinden, Dörfer)</td>
-      <td>Grossenhain</td>
+      <td>Beschreibung (de)</td>
+      <td>Beschreibung des Keywords</td>
+      <td>Bei Kunstwerken: Typ des Kunstwerkes, Name des Kunstschaffenden, Datum der Fertigstellung, gegenwärtiger Standort // Bei allen anderen Kategorien: knapper Beschreib in vollständigen Sätzen // </td>
+      <td>Marmorskulptur von Johan Tobias Sergel (1787). Die Skulptur befindet sich seit 1866 im Nationalmuseum in Stockholm.</td>
     </tr>
     <tr>
       <td>Bundesland/Kanton</td>
