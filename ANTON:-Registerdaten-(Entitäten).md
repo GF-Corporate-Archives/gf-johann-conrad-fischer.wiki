@@ -208,44 +208,26 @@ Referenzbeispiele:
     <tr>
       <td>Beschreibung (de)</td>
       <td>Beschreibung des Keywords</td>
-      <td>Bei Kunstwerken: Typ des Kunstwerkes, Name des Kunstschaffenden, Datum der Fertigstellung, gegenwärtiger Standort // Bei allen anderen Kategorien: knapper Beschreib in vollständigen Sätzen // </td>
+      <td>Bei Kunstwerken: Typ des Kunstwerkes, Name des Kunstschaffenden, Datum der Fertigstellung, gegenwärtiger Standort // Bei allen anderen Kategorien: knapper Beschreib in vollständigen Sätzen</td>
       <td>Marmorskulptur von Johan Tobias Sergel (1787). Die Skulptur befindet sich seit 1866 im Nationalmuseum in Stockholm.</td>
     </tr>
     <tr>
-      <td>Bundesland/Kanton</td>
-      <td>[offizielle Abkürzung]</td>
-      <td>wird nur bei Orten in der Schweiz und in den USA verwendet // in anderen Ländern Anmerkung im Feld "Beschreibung"</td>
-      <td>SH</td>
+      <td>Label (en)</td>
+      <td>[Name auf Englisch]</td>
+      <td>Bei Kunstwerken: [Titel des Kunstwerks] von [Nachnahme des Kunstschaffenden]</td>
+      <td>Amor and Psyche by Sergel</td>
     </tr>
     <tr>
-      <td>Land</td>
-      <td>heutige nationale Zugehörigkeit</td>
-      <td>Auswahlliste // wenn Ort über mehrere Länder wird kein Land ausgewählt (z.B. Alpen)</td>
-      <td>Deutschland</td>
-    </tr>
-    <tr>
-      <td>Adresse</td>
-      <td>heutige Postadresse</td>
-      <td>bleibt meistens leer // kann bei Standorten zur besseren Lokalisierung verwendet werden</td>
-      <td>[Ort "ETH Zürich"] Rämistrasse 101, Zürich</td>
-    </tr>
-    <tr>
-      <td>Andere Namensformen</td>
-      <td>[Name]</td>
-      <td>Name in anderen Sprachen // frühere Schreibweisen // ev. auch Abkürzungen</td>
-      <td>Milano // Thuringia</td>
-    </tr>
-    <tr>
-      <td>Beschreibung</td>
-      <td>Beschreibung von Ortstyp und Lokalisierung</td>
-      <td>v.a. relevant bei historischen Ort</td>
-      <td>[Ort "Jugoslawien"] Ehemaliger Staat auf dem Balkan</td>
+      <td>Beschreibung (en)</td>
+      <td>Beschreibung des Keywords auf Englisch</td>
+      <td>>Bei Kunstwerken: Typ des Kunstwerkes, Name des Kunstschaffenden, Datum der Fertigstellung, gegenwärtiger Standort // Bei allen anderen Kategorien: knapper Beschreib in vollständigen Sätzen</td>
+      <td>Marble sculpture by Johan Tobias Sergel (1787). The sculpture has since 1866 been located at the National Museum in Stockholm.</td>
     </tr>
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
       <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
-      <td>Janelle Jenstad: Shoe Lane. In: Janelle Jenstad (Hg.). The Map of Early Modern London (Ed. 6.6). Victoria 2021. [mapoflondon.uvic.ca/edition/6.6/SHOE1.htm](https://mapoflondon.uvic.ca/edition/6.6/SHOE1.htm) [2021-10-26]</td>
+      <td>Carl Wilhelm Scheele: "Om Brunsten, eller Magnesia, och dess Egenskaper" in Kongliga Vetenskaps Academiens Handlingar 1774: S. 89–116, 177–94. Permalink: [hathitrust.org](https://hdl.handle.net/2027/mdp.39015039452910)</td>
     </tr>
     <tr>
       <td>Kommentar</td>
@@ -255,8 +237,8 @@ Referenzbeispiele:
     </tr>
     <tr>
       <td>externe Links</td>
-      <td>alle möglichen Links zu Geonames, Wikipedia etc.</td>
-      <td>Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens</td>
+      <td>alle möglichen Links zu Wikipedia, Wikimedia Commons, HLS etc.</td>
+      <td>Wikimedia Commons-Einträge und Wikipedia-Einträge in anderen Sprachen müssen unter dem Rider "manual-input" eingetragen werden // Verlinkung von Bildern nur mit Public Domain-Lizenz</td>
       <td>...</td>
     </tr>
   </tbody>
