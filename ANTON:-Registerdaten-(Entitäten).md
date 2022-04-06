@@ -183,6 +183,17 @@ Referenzbeispiele:
 * dephlogistierte Salzsäure ([ID 8405](https://archives.georgfischer.com/keywords/8405))
 * Kaiserkrönung Franz II. (HRR) ([ID 8386](https://archives.georgfischer.com/keywords/8386 ))
 
+<table>
+  <thead>
+    <tr>
+      <th>Feld</th>
+      <th>Inhalt/Schreibweise</th>
+      <th>Bemerkungen</th>
+      <th>Beispiele</th>
+    </tr>
+  </thead>
+  <tbody>
+
 ## Allgemeines
 
 ### Verlinken von Bildern
