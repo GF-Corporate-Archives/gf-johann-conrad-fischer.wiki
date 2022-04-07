@@ -246,7 +246,12 @@ Referenzbeispiele:
 
 ## Allgemeines
 
-### Verlinken von Bildern
+### Verknüpfen von Bildern
+
+Bilder werden mittles der "manual-input" Funktion im Provider-Register verlinkt. Im Feld "Provider" steht der Name der Organisation, z.B. wikimedia commons (alles kleingeschrieben). Im Feld "Provider ID" steht der letzte Teil der URL, z.B: File:Sergel_Gustav_III.jpg. Im Feld "URL" steht die URL, z.B: https://commons.wikimedia.org/wiki/File:Sergel_Gustav_III.jpg
+
+Es sollen nur Bilder aus der public domain und von stabilen Seiten verknüpft werden.
+
 
 ### Allgemeine Richtlinien für Einträge im Feld "Beschreibung"
 
