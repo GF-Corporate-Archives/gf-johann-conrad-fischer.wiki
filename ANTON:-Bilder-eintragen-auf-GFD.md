@@ -1,11 +1,4 @@
-Bilder zu den Akteuren, Orten, Keywords werden auf der Archivdatenbank des GF Konzernarchivs ("Anton"), im Archivbestand [Georg Fischer Dokumentation](https://archives.georgfischer.com/objects/124040) (GFD) hochgeladen, dokumentiert, und mit den entsprechenden Einträgen in der Archivdatenbank
-
-Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträgen in der Archivdatenbank des GF Konzernarchivs ("Anton") verlinkt:
-
-    Akteure: Personen und Gesellschaften, die JCF trifft oder erwähnt
-    Orte: einerseits Punkte der Reiseroute von JCF, andererseits geografische Orte, die im Text erwähnt sind
-    Keywords/Terms: technische Objekte, Kunstwerke (Art der Verlinkung tbd)
-
+Bilder zu den Registerdaten (Akteuren, Orten, Keywords) werden auf der Archivdatenbank des GF Konzernarchivs ("Anton"), im Archivbestand [Georg Fischer Dokumentation](https://archives.georgfischer.com/objects/124040) (GFD) hochgeladen, dokumentiert, und mit den entsprechenden Einträgen der Registerdaten verlinkt. 
 
 
 ## Actors
