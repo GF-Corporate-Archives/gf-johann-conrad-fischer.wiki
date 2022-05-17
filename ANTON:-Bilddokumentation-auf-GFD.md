@@ -65,6 +65,12 @@ Referenzbeispiele:
       <td> Beim Author ersetze "Maler" für "Fotograph", "Bildhauer" etc.</td>
       <td>Portrait von Leonhard Euler, 1753 // Maler: Emmanuel Handmann // Standort: Kunstmuseum Basel, Inv. 276</td>
     </tr>
+ <tr>
+      <td>Schlagwörter // Akteure // Orte </td>
+      <td>Verlinkung mit dem entsprechenden Schlagwort/Akteur/Ort aus den Registerdatenbank</td>
+      <td>WICHTIG: Das Bild sollte NUR mit dem Schlagwort/Akteur/Ort verlinkt werden, wofür es als Illustration dienen soll</td>
+      <td>Euler, Leonhard (1717-1783)</td>
+    </tr>
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
