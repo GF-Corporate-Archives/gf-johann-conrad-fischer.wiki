@@ -68,20 +68,20 @@ Referenzbeispiele:
  <tr>
       <td>Schlagwörter // Akteure // Orte </td>
       <td>Verlinkung mit dem entsprechenden Schlagwort/Akteur/Ort aus den Registerdatenbank</td>
-      <td>WICHTIG: Das Bild sollte NUR mit dem Schlagwort/Akteur/Ort verlinkt werden, wofür es als Illustration dienen soll</td>
+      <td>**WICHTIG**: Das Bild sollte NUR mit dem Schlagwort/Akteur/Ort verlinkt werden, wofür es als Illustration dienen soll</td>
       <td>Euler, Leonhard (1717-1783)</td>
     </tr>
     <tr>
-      <td>Quellen</td>
-      <td>bibliografische Angaben</td>
-      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30)</td>
-      <td>Schaffhauser Biographien Band IV 58 (1981) S. 260-265. // Max Ruh: Die Briefe Johann Conrad Fischers an Heinrich Zschokke. In: Schaffhauser Beiträge zur Geschichte, 64 (1987), S. 23-54. // Johann Conrad Fischer: Tagebücher 1773-1854. Bearbeitet von Karl Schib. Schaffhausen 1951. Seite 5.</td>
+      <td>Zugangsbestimmungen / Sperrfrist</td>
+      <td>Öffentlich</td>
+      <td>Auswahlliste</td>
+      <td>Öffentlich</td>
     </tr>
     <tr>
-      <td>Geschichte intern</td>
-      <td>Vermerk "Reisetagebücher JCF, Tagebuch [xxxx]"</td>
+      <td>Kopien/Reproduktionen</td>
+      <td>Informationen zur hochgeladenen Bilddatei des Werkes</td>
       <td>Bezug zu Onlineedition</td>
-      <td>Reisetagebücher JCF, Tagebuch 1794</td>
+      <td>Digitalisat: Kunstmuseum Basel 2012 // Quelle: [Wikimedia Commons](https://en.wikipedia.org/wiki/File:Leonhard_Euler.jpg) // Lizenz: Public Domain</td>
     </tr>
     <tr>
       <td>externe Links</td>
@@ -91,3 +91,12 @@ Referenzbeispiele:
     </tr>
   </tbody>
 </table>
+
+
+Bemerkungen:
+
+Auswahlkriterien für Bilder
+
+Grundsätzlich: Nur Bilder in der Public Domain/Mit einer cc licence
+Bilder Ortsschlagworte: möglichst Zeitgemäss. Beispiel: 
+
