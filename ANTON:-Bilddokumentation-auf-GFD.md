@@ -3,6 +3,11 @@ Bilder zu den Registerdaten (Akteuren, Orten, Keywords) werden auf der Archivdat
 
 ## Bilddokumentation
 
+- Bilder zu Personenschlagworten werden im Bestand GFD 1 erfasst.
+- Bilder zu Ortsschlagworten werden im Bestand GFD 2 erfasst.
+- Bilder zu Sachschlagworten werden im Bestand GFD 3 erfasst. 
+
+
 Referenzbeispiele:
 * Leonhard Euler (Portrait), von Emmanuel Handmann ([Link](https://archives.georgfischer.com/objects/124044))
 * Jönköping (Karte) ([Link](https://archives.georgfischer.com/objects/124088))
