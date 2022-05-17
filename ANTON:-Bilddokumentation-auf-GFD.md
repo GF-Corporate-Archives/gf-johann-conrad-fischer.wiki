@@ -1,18 +1,12 @@
 Bilder zu den Registerdaten (Akteuren, Orten, Keywords) werden auf der Archivdatenbank des GF Konzernarchivs ("Anton"), im Archivbestand [Georg Fischer Dokumentation](https://archives.georgfischer.com/objects/124040) (GFD) hochgeladen, dokumentiert, und mit den entsprechenden Einträgen der Registerdaten verlinkt. 
 
 
-## Actors
-
-Im Text:
-```xml
-<persName ref="gfa-actors-7372"></persName>
-```
-Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
+## Bilddokumentation
 
 Referenzbeispiele:
-* Christoph Jetzler ([ID 7372](https://archives.georgfischer.com/actors/7372))
-* Andreas Schalch ([ID 7373](https://archives.georgfischer.com/actors/7373))
-* Lateinische Schule ([ID 7375](https://archives.georgfischer.com/actors/7375))
+* Leonhard Euler (Portrait), von Emmanuel Handmann ([Link](https://archives.georgfischer.com/objects/124044))
+* Jönköping (Karte) ([Link](https://archives.georgfischer.com/objects/124088))
+
 
 <table>
   <thead>
