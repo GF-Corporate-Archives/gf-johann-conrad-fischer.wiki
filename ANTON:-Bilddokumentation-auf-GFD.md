@@ -80,20 +80,20 @@ Referenzbeispiele:
     <tr>
       <td>Kopien/Reproduktionen</td>
       <td>Informationen zur hochgeladenen Bilddatei des Werkes in Format Digitalisat: [Verantwortliche Institutionen/Personen für die digitale Reproduktion und Datum] // Quelle: [Quelle der Bilddatei mit Link auf Website] // Lizenz: [Lizenz der Bilddatei]</td>
-      <td></td>
+      <td>Falls die Bilddatei nicht von einer Website stammt (z.B. eigenes Foto), die Angaben entsprechend anpassen</td>
       <td>Digitalisat: Kunstmuseum Basel 2012 // Quelle: [Wikimedia Commons](https://en.wikipedia.org/wiki/File:Leonhard_Euler.jpg) // Lizenz: Public Domain</td>
     </tr>
     <tr>
       <td>Gesperrt</td>
       <td>Ja</td>
-      <td>Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens</td>
+      <td></td>
       <td></td>
     </tr>
   </tbody>
 </table>
 
 
-Bemerkungen:
+## Bemerkungen:
 
 Auswahlkriterien für Bilder
 
