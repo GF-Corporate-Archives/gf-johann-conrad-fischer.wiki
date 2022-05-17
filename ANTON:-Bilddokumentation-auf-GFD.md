@@ -32,14 +32,20 @@ Referenzbeispiele:
     <tr>
       <td>Laufzeit</td>
       <td>Datierung des Werks</td>
-      <td> Eintrag im Format Von-Bis, ungefähre Datierungen mit 'ca.'</td>
+      <td> Eintrag im Format "von-bis", ungefähre Datierungen mit "ca." möglich</td>
       <td>1753</td>
     </tr>
     <tr>
-      <td>Andere Namensformen</td>
-      <td>[Vorname Nachname]</td>
-      <td>ev. auch Abkürzungen</td>
-      <td>Christoph Jezler, Christof Jezler</td>
+      <td>Verzeichnungsstufe</td>
+      <td>Einzelstück</td>
+      <td>Auswahlliste</td>
+      <td>Einzelstück</td>
+    </tr>
+ <tr>
+      <td>Verzeichnungsstufe</td>
+      <td>Einzelstück</td>
+      <td>Auswahlliste</td>
+      <td>Einzelstück</td>
     </tr>
     <tr>
       <td>von/bis</td>
