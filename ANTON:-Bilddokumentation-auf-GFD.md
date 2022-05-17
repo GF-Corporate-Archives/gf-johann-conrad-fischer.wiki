@@ -24,8 +24,8 @@ Referenzbeispiele:
   </thead>
   <tbody>
     <tr>
-      <td>Akteurstyp</td>
-      <td>Person oder Körperschaft</td>
+      <td>Titel</td>
+      <td>[Titel des Werkes]([Bildart]), von [Author des Werkes]</td>
       <td>Auswahlliste</td>
       <td>Person</td>
     </tr>
