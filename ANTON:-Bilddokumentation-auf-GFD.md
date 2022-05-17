@@ -112,8 +112,14 @@ Bei Büchern die Titelseite einer zeitgemässen Ausgabe.
 Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und die Felder folgendermassen ausfüllen:
 
 <table>
-    
-   <tbody>
+   <thead>
+      <tr>
+        <th>Feld</th>
+        <th>Inhalt</th>
+        <th>Beispiel</th>
+      </tr>
+    </thead>
+     <tbody>
       <tr>
         <th>Provider</th>
         <th>"anton image"</th>
