@@ -246,25 +246,44 @@ Referenzbeispiele:
 
 ## Allgemeines
 
-### Verknüpfen von Bildern
+### Verlinkung von Bildeinträgen aus GFD 
 
-Bilder werden mittles der "manual-input" Funktion im Provider-Register verlinkt.
+Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und die Felder folgendermassen ausfüllen:
 
-Im Feld "Provider" steht der Name der Organisation, z.B. wikimedia commons (alles kleingeschrieben).
+<table>
+   <thead>
+      <tr>
+        <th>Feld</th>
+        <th>Inhalt</th>
+        <th>Beispiel</th>
+      </tr>
+    </thead>
+     <tbody>
+      <tr>
+        <th>Provider</th>
+        <th>"anton image"</th>
+        <th></th>
+       </tr>
+      <tr>
+        <th>Provider ID</th>
+        <th>Die Objekt-Nummer des GFD-Archiveintrags (ersichtlich im Permalink)</th>
+        <th>124044</th>
+       </tr>
+      <tr>
+        <th>URL</th>
+        <th>Permalink des GFD-Archiveintrags im Anton</th>
+        <th>https://archives.georgfischer.com/objects/124044</th>
+       </tr>
+   </tbody>
+</table>
 
-Im Feld "Provider ID" steht der letzte Teil der URL, z.B: File:Sergel_Gustav_III.jpg.
-
-Im Feld "URL" steht die URL, z.B: https://commons.wikimedia.org/wiki/File:Sergel_Gustav_III.jpg
 
 
-Es sollen nur Bilder aus der public domain und von stabilen Seiten verknüpft werden.
-
-
-### Allgemeine Richtlinien für Einträge im Feld "Beschreibung"
+### Einträge im Feld "Beschreibung"
 
 Der Erste Satz wird wie in Enzyklopädien ohne Verg geschrieben und beinhaltet nur die wesentlichste Beschreibung des Ortes/Person/Schlagwort. Es folgt ein Absatz (in Markdown mit #) und alle weiteren Angaben. Diese können verschieden lang oder kurz sein, aber sollen eine Erklärung der Beziehung des Keywords mit Johann Conrad Fischer beinhalten. 
 
 Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgaben sind darauf anschliessend eingefügt. 
 
-### Allgemeine Richtlinien für Bibliographische Angaben 
+### Bibliographische Angaben 
 
