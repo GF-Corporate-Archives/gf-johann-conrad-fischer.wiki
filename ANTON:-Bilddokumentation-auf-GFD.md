@@ -37,27 +37,33 @@ Referenzbeispiele:
     </tr>
     <tr>
       <td>Verzeichnungsstufe</td>
-      <td>Einzelstück</td>
+      <td>Stückzahl</td>
       <td>Auswahlliste</td>
       <td>Einzelstück</td>
     </tr>
  <tr>
-      <td>Verzeichnungsstufe</td>
-      <td>Einzelstück</td>
+      <td>Umfang (Stückzahl)</td>
+      <td>Normalerweise 1</td>
+      <td></td>
+      <td>1</td>
+    </tr>
+ <tr>
+      <td>Objekttyp</td>
+      <td>Grundsätzlich "Bild", aber "Foto" und "Plan" auch möglich</td>
       <td>Auswahlliste</td>
-      <td>Einzelstück</td>
+      <td>Bild</td>
     </tr>
     <tr>
-      <td>von/bis</td>
-      <td>Lebensdaten in Form [JJJJ-MM-TT]</td>
-      <td>wenn nur Jahr bekannt für Monat und Tag "xxxx-00-00" setzen</td>
-      <td>1734-12-20</td>
+      <td>Datei(en) hochladen</td>
+      <td>In diesem Feld wird die Bilddatei hochgeladen</td>
+      <td></td>
+      <td></td>
     </tr>
     <tr>
-      <td>Geschichte</td>
-      <td>biografische Angaben</td>
-      <td>kurze Charakterisierung mit Haupttätigkeit und Verbindung zu JCF (wenn ersichtlich bzw. relevant)</td>
-      <td>Professor der Mathematik und Physik am Collegium Humanitatis in Schaffhausen. Johann Conrad Fischer besuchte seine Abendkurse in Mathematik.</td>
+      <td>Form und Inhalt</td>
+      <td>Beschreibung des Werks im Format [Werksbeschreibung], [Entstehungsdatum] // Maler: [Author des Werks] // Standort: [Institution, Inventar-Nr.] </td>
+      <td> Beim Author ersetze "Maler" für "Fotograph", "Bildhauer" etc.</td>
+      <td>Portrait von Leonhard Euler, 1753 // Maler: Emmanuel Handmann // Standort: Kunstmuseum Basel, Inv. 276</td>
     </tr>
     <tr>
       <td>Quellen</td>
