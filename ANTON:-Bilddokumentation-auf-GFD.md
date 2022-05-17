@@ -103,18 +103,19 @@ Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter 
 
 Die Bilddateien werden von Wikimedia Commons oder von etablierten Institutions-Websites bezogen (z.B. e-rara).
 
-
+#
 
 **Bilder zu Ortsschlagworten:** 
 
 möglichst zeitgemäss. Jüngere Fotografien sind in Ordnung, so lange sie einen Eindruck vermitteln, wie der Ort zu Johann Conrad Fischers Besuch ausgesehen haben könnte. 
 
-
+#
 
 **Bilder zu Sachschlagworten:**
  
 Bei Büchern die Titelseite einer zeitgemässen Ausgabe. 
 
+#
 
 ### Verlinkung mit den Registereinträgen 
 
