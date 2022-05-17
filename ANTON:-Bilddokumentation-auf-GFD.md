@@ -135,6 +135,7 @@ Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und
         <th>Permalink des GFD-Archiveintrags im Anton</th>
         <th>https://archives.georgfischer.com/objects/124044</th>
        </tr>
+   </tbody>
 </table>
 
 
