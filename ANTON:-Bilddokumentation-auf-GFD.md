@@ -97,7 +97,9 @@ Referenzbeispiele:
 
 ### Auswahlkriterien für Bilder
 
-Grundsätzlich: Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter einer **Creative Commons**-Lizenz. 
+**Grundsätzlich:**
+
+Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter einer **Creative Commons**-Lizenz. 
 
 Die Bilddateien werden von Wikimedia Commons oder von etablierten Institutions-Websites bezogen (z.B. e-rara).
 
