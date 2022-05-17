@@ -79,7 +79,7 @@ Referenzbeispiele:
     </tr>
     <tr>
       <td>Kopien/Reproduktionen</td>
-      <td>Informationen zur hochgeladenen Bilddatei des Werkes in Format Digitalisat: [Verantwortliche Institutionen/Personen für die digitale Reproduktion und Datum] // Quelle: [Quelle der Bilddatei mit Link auf Website] // Lizenz: [Lizenz der Bilddatei]</td>
+      <td>Informationen zur hochgeladenen Bilddatei des Werkes in Format Digitalisat: [Verantwortliche Institutionen/Personen für die digitale Reproduktion und Datum] // Quelle: [Quelle der Bilddatei mit Link auf Website] // Lizenz: [Lizenz der Reproduktion]</td>
       <td>Falls die Bilddatei nicht von einer Website stammt (z.B. eigenes Foto), die Angaben entsprechend anpassen</td>
       <td>Digitalisat: Kunstmuseum Basel 2012 // Quelle: [Wikimedia Commons](https://en.wikipedia.org/wiki/File:Leonhard_Euler.jpg) // Lizenz: Public Domain</td>
     </tr>
@@ -95,8 +95,17 @@ Referenzbeispiele:
 
 ## Bemerkungen:
 
-Auswahlkriterien für Bilder
+#Auswahlkriterien für Bilder
 
-Grundsätzlich: Nur Bilder in der Public Domain/Mit einer cc licence
-Bilder Ortsschlagworte: möglichst Zeitgemäss. Beispiel: 
+Grundsätzlich: Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter einer **Creative Commons**-Lizenz. 
+
+Die Bilddateien werden von Wikimedia Commons oder von etablierten Institutions-Websites bezogen (z.B. e-rara).
+
+Bilder zu Ortsschlagworten: möglichst Zeitgemäss. Beispiel: 
+
+Bilder zu Sachschlagworten: Bei Büchern
+
+# Verlinkung mit den Registereinträgen 
+
+
 
