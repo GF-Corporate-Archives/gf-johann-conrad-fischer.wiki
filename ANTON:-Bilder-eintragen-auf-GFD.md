@@ -1,4 +1,4 @@
-Bilder zu den Akteuren, Orten, Keywords werden auf der Archivdatenbank des GF Konzernarchivs ("Anton"), im Archivbestand (Georg Fischer Dokumentation)[https://archives.georgfischer.com/objects/124040] (GFD) hochgeladen, dokumentiert, und mit den entsprechenden Einträgen in der Archivdatenbank
+Bilder zu den Akteuren, Orten, Keywords werden auf der Archivdatenbank des GF Konzernarchivs ("Anton"), im Archivbestand [Georg Fischer Dokumentation](https://archives.georgfischer.com/objects/124040) (GFD) hochgeladen, dokumentiert, und mit den entsprechenden Einträgen in der Archivdatenbank
 
 Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträgen in der Archivdatenbank des GF Konzernarchivs ("Anton") verlinkt:
 
