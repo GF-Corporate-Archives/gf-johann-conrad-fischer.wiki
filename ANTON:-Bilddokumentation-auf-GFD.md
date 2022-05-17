@@ -25,15 +25,15 @@ Referenzbeispiele:
   <tbody>
     <tr>
       <td>Titel</td>
-      <td>[Titel des Werkes]([Bildart]), von [Author des Werkes]</td>
+      <td>[Titel des Werks]([Bildart]), von [Author des Werks]</td>
       <td>Die Bildart soll möglichst allgemein gehalten werden: Portrait, Fotographie, Landkarte, Gemälde, etc.</td>
       <td>Leonhard Euler (Portrait), von Emmanuel Handmann</td>
     </tr>
     <tr>
-      <td>Name</td>
-      <td>[Nachname, Vorname]</td>
-      <td>ohne akademische oder Adelstitel // ev. mit Zusatz wie "der Ältere" oder römischer Zählung // bei unterschiedlichen Schreibweisen wird die Schreibweise der GND-Normdatei übernommen</td>
-      <td>Jetzler, Christoph</td>
+      <td>Laufzeit</td>
+      <td>Datierung des Werks</td>
+      <td> Eintrag im Format Von-Bis, ungefähre Datierungen mit 'ca.'</td>
+      <td>1753</td>
     </tr>
     <tr>
       <td>Andere Namensformen</td>
