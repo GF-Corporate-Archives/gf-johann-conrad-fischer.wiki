@@ -95,7 +95,7 @@ Referenzbeispiele:
 
 ## Bemerkungen:
 
-#Auswahlkriterien für Bilder
+# Auswahlkriterien für Bilder
 
 Grundsätzlich: Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter einer **Creative Commons**-Lizenz. 
 
