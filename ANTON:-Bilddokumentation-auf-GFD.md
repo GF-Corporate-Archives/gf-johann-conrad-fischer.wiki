@@ -101,11 +101,46 @@ Grundsätzlich: Wir verwenden Werke und Bild-Reproduktionen in der **Public Doma
 
 Die Bilddateien werden von Wikimedia Commons oder von etablierten Institutions-Websites bezogen (z.B. e-rara).
 
-Bilder zu Ortsschlagworten: möglichst zeitgemäss. Jüngere Fotografien sind in Ordnung, so lange sie einen Eindruck vermitteln, wie der Ort zu Johann Conrad Fischer's Besuch ausgesehen haben könnte. 
+Bilder zu Ortsschlagworten: 
+möglichst zeitgemäss. Jüngere Fotografien sind in Ordnung, so lange sie einen Eindruck vermitteln, wie der Ort zu Johann Conrad Fischer's Besuch ausgesehen haben könnte. 
 
-Bilder zu Sachschlagworten: Bei Büchern die Titelseite einer zeitgemässen Ausgabe. 
+Bilder zu Sachschlagworten: 
+Bei Büchern die Titelseite einer zeitgemässen Ausgabe. 
 
 ### Verlinkung mit den Registereinträgen 
+
+Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und die Felder folgendermassen ausfüllen:
+
+<table>
+    <thead>
+      <tr>
+        <th>Feld</th>
+        <th>Inhalt</th>
+        <th>Beispiel</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>Provider</th>
+        <th>"anton image"</th>
+        <th></th>
+       </tr>
+      <tr>
+        <th>Provider ID</th>
+        <th>Die Objekt-Nummer des GFD-Archiveintrags (ersichtlich im Permalink)</th>
+        <th>124044</th>
+       </tr>
+      <tr>
+        <th>URL</th>
+        <th>Permalink des GFD-Archiveintrags im Anton</th>
+        <th>https://archives.georgfischer.com/objects/124044</th>
+       </tr>
+</table>
+
+
+
+
+
 
 
 
