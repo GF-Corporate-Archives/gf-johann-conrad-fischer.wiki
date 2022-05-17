@@ -95,7 +95,7 @@ Referenzbeispiele:
 
 ## Bemerkungen:
 
-# Auswahlkriterien für Bilder
+### Auswahlkriterien für Bilder
 
 Grundsätzlich: Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter einer **Creative Commons**-Lizenz. 
 
@@ -105,7 +105,7 @@ Bilder zu Ortsschlagworten: möglichst Zeitgemäss. Beispiel:
 
 Bilder zu Sachschlagworten: Bei Büchern
 
-# Verlinkung mit den Registereinträgen 
+### Verlinkung mit den Registereinträgen 
 
 
 
