@@ -43,9 +43,9 @@ Referenzbeispiele:
     </tr>
  <tr>
       <td>Umfang (Stückzahl)</td>
-      <td>Normalerweise 1</td>
-      <td></td>
       <td>1</td>
+      <td></td>
+      <td></td>
     </tr>
  <tr>
       <td>Objekttyp</td>
@@ -75,7 +75,7 @@ Referenzbeispiele:
       <td>Zugangsbestimmungen / Sperrfrist</td>
       <td>Öffentlich</td>
       <td>Auswahlliste</td>
-      <td>Öffentlich</td>
+      <td></td>
     </tr>
     <tr>
       <td>Kopien/Reproduktionen</td>
@@ -84,10 +84,10 @@ Referenzbeispiele:
       <td>Digitalisat: Kunstmuseum Basel 2012 // Quelle: [Wikimedia Commons](https://en.wikipedia.org/wiki/File:Leonhard_Euler.jpg) // Lizenz: Public Domain</td>
     </tr>
     <tr>
-      <td>externe Links</td>
-      <td>alle möglichen Links zu GND, Wikipedia etc.</td>
+      <td>Gesperrt</td>
+      <td>Ja</td>
       <td>Achtung: Suche nach Links auch mit verwandten Schreibweisen des Namens</td>
-      <td>...</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
