@@ -32,7 +32,7 @@ Bezeichnet Anfang und Ende des Textvorsatzes.
 
 Bezeichnet Anfang und Ende des Textkörpers.
 
-## Textvorsatz-Struktur 
+## Strukturen im Textvorsatz
 
 **Titelblatt** 
  
@@ -52,7 +52,7 @@ Bezeichnet Anfang und Ende des Titels.
 
 Bezeichnet Anfang und Ende des Vorwortes. 
 
-## Textkörper-Struktur
+## Strukturen im Textkörper
 
 Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag das Hauptelement der Textkörper-Struktur. 
  
@@ -60,7 +60,7 @@ Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag d
 
 Bezeichnet Anfang und Ende eines Reisetages. 
 
-## Text-Struktur-Elemente
+## Allgemeine Text-Elemente
 
 **Einteilung** 
 
@@ -109,6 +109,9 @@ Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifizi
 
 **Marginalia**
 
+`<add place=""></add>`
+
+Zur Plazierung der Marginalia, siehe [https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.placement.html].
 
 
 ## Verweise
