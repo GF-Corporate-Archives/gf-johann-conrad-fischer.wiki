@@ -117,7 +117,7 @@ Möglichst zeitgemäss. Jüngere Fotografien sind in Ordnung, so lange sie einen
 
 - Kunstwerke: die Reproduktion des Werkes.
 
-- Begriffe, Verfahren, usw.: Illustrationen. Beispiel:[Stückbohrverfahren](https://archives.georgfischer.com/objects/124079)
+- Begriffe, Verfahren, usw.: zeitgemässe Illustrationen. Beispiel: [Stückbohrverfahren](https://archives.georgfischer.com/objects/124079)
 
 #
 
