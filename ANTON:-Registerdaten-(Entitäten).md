@@ -287,3 +287,8 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 
 ### Bibliographische Angaben 
 
+Beispiele:
+
+- Arvid Baeckström: Kongl. Modellkammaren. Daedalus 1959, S. 55-72.
+
+
