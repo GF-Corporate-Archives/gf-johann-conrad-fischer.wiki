@@ -109,9 +109,9 @@ Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifizi
 
 **Marginalia**
 
-`<add place=""></add>`
+`<add></add>`
 
-Zur Plazierung der Marginalia, siehe (https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.placement.html).
+Zur Präzisierung der Plazierung der Marginalie im Text, siehe (https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.placement.html).
 
 
 ## Verweise
