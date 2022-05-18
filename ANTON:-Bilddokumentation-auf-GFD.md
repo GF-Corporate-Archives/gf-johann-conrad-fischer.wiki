@@ -101,19 +101,23 @@ Referenzbeispiele:
 
 Wir verwenden Werke und Bild-Reproduktionen in der **Public Domain** oder unter einer **Creative Commons**-Lizenz. 
 
-Die Bilddateien werden von Wikimedia Commons oder von etablierten Institutions-Websites bezogen (z.B. e-rara).
+Die Bilddateien werden von *Wikimedia Commons* oder von etablierten Institutions-Websites bezogen (z.B. e-rara).
 
 #
 
 **Bilder zu Ortsschlagworten:** 
 
-möglichst zeitgemäss. Jüngere Fotografien sind in Ordnung, so lange sie einen Eindruck vermitteln, wie der Ort zu Johann Conrad Fischers Besuch ausgesehen haben könnte. 
+Möglichst zeitgemäss. Jüngere Fotografien sind in Ordnung, so lange sie einen Eindruck vermitteln, wie der Ort zu Johann Conrad Fischers Besuch ausgesehen haben könnte. 
 
 #
 
 **Bilder zu Sachschlagworten:**
  
-Bei Büchern die Titelseite einer zeitgemässen Ausgabe. 
+- Bücher: die Titelseite einer zeitgemässen Ausgabe. 
+
+- Kunstwerke: die Reproduktion des Werkes.
+
+- Begriffe, Verfahren, usw.: Illustrationen. Beispiel: (https://archives.georgfischer.com/objects/124079)[Stückbohrverfahren] 
 
 #
 
