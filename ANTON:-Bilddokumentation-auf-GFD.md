@@ -25,7 +25,7 @@ Referenzbeispiele:
   <tbody>
     <tr>
       <td>Titel</td>
-      <td>[Titel des Werks]([Bildart]), von [Author des Werks]</td>
+      <td>[Titel des Werks/Beschreibung des Bildes]([Bildart]), von [Author des Werks]</td>
       <td>Die Bildart soll möglichst allgemein gehalten werden: Portrait, Fotographie, Landkarte, Gemälde, etc.</td>
       <td>Leonhard Euler (Portrait), von Emmanuel Handmann</td>
     </tr>
