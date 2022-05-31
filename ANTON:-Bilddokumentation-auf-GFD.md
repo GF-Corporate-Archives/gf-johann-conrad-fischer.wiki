@@ -9,7 +9,7 @@ Bilder zu den Registerdaten (Akteuren, Orten, Keywords) werden auf der Archivdat
 
 
 Referenzbeispiele:
-* Leonhard Euler (Portrait), von Emmanuel Handmann ([Link](https://archives.georgfischer.com/objects/124044))
+* Leonhard Euler (Portrait von Emmanuel Handmann) ([Link](https://archives.georgfischer.com/objects/124044))
 * Jönköping (Karte) ([Link](https://archives.georgfischer.com/objects/124088))
 
 
@@ -25,7 +25,7 @@ Referenzbeispiele:
   <tbody>
     <tr>
       <td>Titel</td>
-      <td>[Titel des Werks/Beschreibung des Bildes]([Bildart] von [Author des Werks])</td>
+      <td>[Titel des Werks/Beschreibung des Bildes] ([Bildart] von [Author des Werks])</td>
       <td>Die Bildart soll möglichst allgemein gehalten werden: Portrait, Fotographie, Landkarte, Gemälde, etc.</td>
       <td>Leonhard Euler (Portrait von Emmanuel Handmann)</td>
     </tr>
