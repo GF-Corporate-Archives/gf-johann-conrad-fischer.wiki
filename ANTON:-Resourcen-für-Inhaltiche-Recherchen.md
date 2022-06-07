@@ -2,7 +2,7 @@
 
 ### London 
 
-- The Post Office Annual Directory, 15. Ed., London: B. Critchett, 1814, S. 163. [(Link)](https://hdl.handle.net/2027/njp.32101041607647)
+- The Post Office Annual Directory, 15. Ed., London: B. Critchett, 1814. [(Link)](https://hdl.handle.net/2027/njp.32101041607647)
 
 ## Externe Kontakte & Anfragen 
 
