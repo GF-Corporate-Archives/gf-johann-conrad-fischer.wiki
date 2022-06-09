@@ -292,4 +292,10 @@ Beispiele:
 - Arvid Baeckström: Kongl. Modellkammaren. Daedalus 1959, S. 55-72.
 - Barry Smith and Paul Skelton: "Paris Hotel" in DOVER KENT ARCHIVES [(Link)](http://www.dover-kent.com/Paris-Hotel.html) (Abgerufen: 23-05-2022)
 
+### GeoNames
+
+Website:   https://www.geonames.org/login
+Username:  Eisenbibliothek_GF
+PW:        Anfragen bei N_Lutz
+
 
