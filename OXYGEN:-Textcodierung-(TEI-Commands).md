@@ -122,7 +122,9 @@ Zur Präzisierung der Plazierung der Marginalie im Text, siehe (https://tei-c.or
 
 Bezeichnet Anfang und Ende eines Querverweises, wobei `ref="gfa-places-x">` die Verknüpfung mit dem Ortseintrag auf Anton herstellt. 
 
-Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"` gekennzeichnet. 
+Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"` gekennzeichnet, und mit `when="x"`wird das Reisedatum vermerkt (wobei x=yyyy-mm-dd). 
+
+Bei mehreren Orten pro Datum die Reihenfolge mit 'n="1, 2, etc."' markieren, NUR wenn die Reihenfolge der Ortsnamen im Text NICHT der tatsächlichen Chronologie entsprechen. 
 
 **Personenverweis** 
  
