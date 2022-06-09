@@ -294,8 +294,8 @@ Beispiele:
 
 ### GeoNames
 
-Website:   https://www.geonames.org/login
-Username:  Eisenbibliothek_GF
-PW:        Anfragen bei N_Lutz
+- Website:   https://www.geonames.org/login
+- Username:  Eisenbibliothek_GF
+- PW:        Anfragen bei N_Lutz
 
 
