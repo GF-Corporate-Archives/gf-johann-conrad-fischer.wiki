@@ -165,7 +165,7 @@ Bezeichnet Anfang und Ende einer Datumsangabe, wobei `when="x"` das Datum im For
  
 Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="travelday"`gekennzeichnet. 
 
-Ist im Tagebuch ein Datum fehlerhaft wiedergegeben, dann mit '<note></note>`anmerken, und mit `<date></date>` das korrekte Datum vermerken.
+Ist im Tagebuch ein Datum fehlerhaft wiedergegeben, dann mit `<note></note>` anmerken, und mit `<date></date>` das korrekte Datum vermerken.
 
 **Personangaben**
 
