@@ -11,6 +11,7 @@ Bilder zu den Registerdaten (Akteuren, Orten, Keywords) werden auf der Archivdat
 Referenzbeispiele:
 * Leonhard Euler (Portrait von Emmanuel Handmann) ([Link](https://archives.georgfischer.com/objects/124044))
 * Jönköping (Karte) ([Link](https://archives.georgfischer.com/objects/124088))
+* Psyche und Amor (Gemälde von Louis-Jean-François Lagrenée) ([Link](https://archives.georgfischer.com/objects/124075))
 
 
 <table>
