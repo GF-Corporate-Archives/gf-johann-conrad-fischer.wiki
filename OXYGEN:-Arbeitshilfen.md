@@ -7,6 +7,16 @@ Website:
 
 ```https://sources-online.org/exist/apps/gf-annotate/index.html```
 
+Vorgehensweise File-Management:
+
+- Aktuellste .xml File auf *sources-online* hochladen
+- Taggen
+- Speichern
+- die bearbeitete File von *sources-online* als .xml Datei herunterladen
+- Die heruntergeladene Datei in den Githubordner *src* ablegen (wenn die Frage auftaucht: "Bestehende Datei ersetzen?" ==> JA
+
+
+
 # Einzeiler
 
 ## Seitenumbrüche erstellen
