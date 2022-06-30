@@ -13,7 +13,7 @@ Vorgehensweise File-Management:
 - Taggen
 - Speichern
 - die bearbeitete File von *sources-online* als .xml Datei herunterladen
-- Die heruntergeladene Datei in den Githubordner *src* ablegen. Wenn die Frage auftaucht: "Bestehende Datei ersetzen?" ==> JA
+- Die heruntergeladene Datei in den Github-Ordner *src* ablegen. Wenn die Frage auftaucht: "Bestehende Datei ersetzen?" ==> JA
 
 
 
