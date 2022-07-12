@@ -1,5 +1,9 @@
 ## Publikationen
 
+### UK
+
+- Historical Directories of England & Wales [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4)
+
 ### London 
 
 - Kent's Directory for the Year 1794. Cities of London and Westminster, & Borough of Southwark. 62nd edn. London: R. and H. Causton, 1794. 
