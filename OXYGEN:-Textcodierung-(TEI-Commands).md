@@ -181,7 +181,7 @@ _Beispiel: "Nicht weit von dem Eingänge stösst man sogleich auf die berühmte 
 
 **Ortsangaben**
 
-Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, oder um Unklarheiten zu vermindern. 
+Jede erste neue Ortsnennung wird gekennzeichnet, oder wenn es kontextgemäss Sinn macht, z.B. nachdem ein längerer Einschub die Reiseerzählung unterbrochen hat, wenn das Itinerar nach einem Einschub wieder der Chronologie folgt, und allgemein, um Unklarheiten zu vermindern. 
 
 _Beispiel: S. 40: "Der letztverstorbene König"_
 
