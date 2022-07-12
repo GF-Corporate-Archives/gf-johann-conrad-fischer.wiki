@@ -168,8 +168,8 @@ Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="t
 Ist im Tagebuch ein Datum fehlerhaft wiedergegeben, dann mit `<note></note>` anmerken, und mit `<date></date>` das korrekte Datum vermerken.
 
 Weitere mögliche Attribute (statt when=""):
-- notBefore="", notAfter="" == Wenn ein TAQ oder TPQ bekannt ist
-- from="" to="" == bei einer Zeitdauer mit bekanntem Anfangs- und Enddatum
+- notBefore=""; notAfter="" == Wenn ein TAQ oder TPQ bekannt ist
+- from=""; to="" == bei einer Zeitdauer mit bekanntem Anfangs- und Enddatum
 
 **Personangaben**
 
