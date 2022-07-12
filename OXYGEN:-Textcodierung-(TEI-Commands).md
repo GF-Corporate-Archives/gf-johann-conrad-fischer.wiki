@@ -157,7 +157,7 @@ Bezeichnet Anfang und Ende eines Querverweises im Text, wobei `target="x"`das Ob
 
 Bezeichnet Anfang und Ende einer Anmerkung.
 
-**Datumsangaben**  
+**Zeitangaben**  
   
 `<date when="x"></date>` 
 
@@ -166,6 +166,10 @@ Bezeichnet Anfang und Ende einer Datumsangabe, wobei `when="x"` das Datum im For
 Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="travelday"`gekennzeichnet. 
 
 Ist im Tagebuch ein Datum fehlerhaft wiedergegeben, dann mit `<note></note>` anmerken, und mit `<date></date>` das korrekte Datum vermerken.
+
+Weitere mögliche Attribute (statt when=""):
+- notBefore="", notAfter="" == Wenn ein TAQ oder TPQ bekannt ist
+- from="" to="" == bei einer Zeitdauer mit bekanntem Anfangs- und Enddatum
 
 **Personangaben**
 
