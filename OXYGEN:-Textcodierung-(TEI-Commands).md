@@ -181,7 +181,8 @@ _Beispiel: Gustav III. (Schweden)_
 
 Auf Personen wird nur verwiesen wenn sie im Text direkt ("Gustav III.", "Hr. Plageman")  oder indirekt ("der letztverstorbene König", "Er", etc. genannt werden.
 
-_Beispiel: "Nicht weit von dem Eingänge stösst man sogleich auf die berühmte Gruppe des Laocoon"_ (Es wird ein Sachverweis getätigt, aber keinen Personenverweis auf den Künstler.)
+_Beispiel: "Nicht weit von dem Eingänge stösst man sogleich auf die berühmte Gruppe des Laocoon"_
+(Es wird ein Sachverweis getätigt, aber kein Personenverweis auf den Künstler.)
 
 **Ortsangaben**
 
