@@ -285,6 +285,11 @@ Der Erste Satz wird wie in Enzyklopädien ohne Verg geschrieben und beinhaltet n
 
 Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgaben sind darauf anschliessend eingefügt. 
 
+### Spezialfälle bei der Ortstypisierung
+
+- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysyre) = Berg, Hügel, Felsen
+- Brücken = Strasse, Eisenbahnlinie
+
 ### Bibliographische Angaben 
 
 Beispiele:
