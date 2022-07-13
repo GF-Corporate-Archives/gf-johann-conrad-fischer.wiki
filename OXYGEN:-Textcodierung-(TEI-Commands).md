@@ -113,6 +113,11 @@ Bezeichnet Anfang und Ende einer Figur im Textverlauf. `xml:id="fig1` identifizi
 
 Zur Präzisierung der Plazierung der Marginalie im Text, siehe (https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.placement.html).
 
+**Kursiva**
+
+`<emph rend="italic"></emph>`
+
+Die Ortsnamen und Personennamen werden nicht kursiv wiedergegeben. Über andere Fälle wird individuell entschieden (Direkte Rede: Beispiel TB 1814, S. 89, 90). 
 
 ## Verweise
 
