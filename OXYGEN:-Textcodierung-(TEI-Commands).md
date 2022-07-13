@@ -127,9 +127,11 @@ Die Ortsnamen und Personennamen werden nicht kursiv wiedergegeben. Über andere 
 
 Bezeichnet Anfang und Ende eines Querverweises, wobei `ref="gfa-places-x">` die Verknüpfung mit dem Ortseintrag auf Anton herstellt. 
 
+**Itinerar**
+
 Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"` gekennzeichnet, und mit `when="yyyy-mm-dd"`wird das Reisedatum vermerkt. 
 
-Bei mehreren Orten pro Datum die Reihenfolge mit 'n="1, 2, etc."' markieren, NUR wenn die Reihenfolge der Ortsnamen im Text NICHT der tatsächlichen Chronologie entsprechen. 
+Bei mehreren Orten pro Datum die Reihenfolge mit 'n="1, 2, etc."' markieren, wenn die Reihenfolge der Ortsnamen im Text NICHT der tatsächlichen Chronologie entsprechen. 
 
 Beispiel:
 `<placeName ref="gfa-places-142" type="itinerar" when="1814-08-06" n="1"></placeName>` 
