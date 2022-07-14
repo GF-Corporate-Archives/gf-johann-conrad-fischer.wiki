@@ -303,4 +303,11 @@ Beispiele:
 - Username:  Eisenbibliothek_GF
 - PW:        Anfragen bei N_Lutz
 
+## Export der Registerdaten
+
+Die Entitäten können auf die in der Edition vorkommenden eingeschränkt werden:
+
+```bash
+php artisan anton:export actors --where='history_intern like "%Reisetagebücher JCF%"' --env archives -vv
+```
 
