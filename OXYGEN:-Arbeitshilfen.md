@@ -5,7 +5,9 @@
 
 Website: 
 
-```https://sources-online.org/exist/apps/gf-annotate/index.html```
+```https://georg-fischer.tei-publisher.com/index.html ```
+
+(Alte Addresse: ```https://sources-online.org/exist/apps/gf-annotate/index.html```)
 
 Vorgehensweise File-Management:
 
