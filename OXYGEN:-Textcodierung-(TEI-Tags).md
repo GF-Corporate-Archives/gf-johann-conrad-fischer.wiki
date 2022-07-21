@@ -143,7 +143,9 @@ Beispiel:
  
 `<persName ref="gfa-actors-x"></persName>` 
 
-Bezeichnet Anfang und Ende eines Personenverweises, wobei `ref="gfa-actors-x">` die Verknüpfung mit dem Personeneintrag auf Anton herstellt. 
+Bezeichnet Anfang und Ende eines Personenverweises, wobei `ref="gfa-actors-x">` die Verknüpfung mit dem Personeneintrag auf Anton herstellt.
+
+Handelt es sich bei der Person um jemanden, den Fischer persönlich getroffen hat, dann mit Attribut `@type="met"`ergänzen.
 
 **Sachverweis** 
  
