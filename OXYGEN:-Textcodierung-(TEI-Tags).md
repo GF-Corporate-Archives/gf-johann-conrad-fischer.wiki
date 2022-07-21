@@ -141,6 +141,10 @@ Bei mehreren Orten pro Datum die Reihenfolge mit 'n="1, 2, etc."' markieren, wen
 Beispiel:
 `<placeName ref="gfa-places-142" type="itinerar" when="1814-08-06" n="1"></placeName>` 
 
+***Orte ohne Koordinaten***
+
+Bei Orten auf dem Itinerar, deren Koordinaten unbekannt oder unpassend sind, das Attribut `subtype="no_location"`verwenden
+
 
 **Personenverweis** 
  
