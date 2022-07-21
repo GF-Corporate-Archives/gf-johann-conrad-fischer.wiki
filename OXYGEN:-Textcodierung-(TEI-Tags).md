@@ -68,7 +68,7 @@ Bezeichnet Anfang und Ende eines Reisetages.
 
 Bezeichnet Anfang und Ende einer Einteilung. 
 
-Wenn die Einteilung ein `<date>`mit `@type="travelday"` enthält, dann in der `<div>` das Attribut `type="day"` ergänzen.
+Wenn der Text in der Einteilung ein `<date>`mit `@type="travelday"` enthält, dann in der `<div>` das Attribut `type="day"` ergänzen. Für Auszeichnung `<date>`, siehe weiter unten. 
 
 
 **Seitenumbruch** 
