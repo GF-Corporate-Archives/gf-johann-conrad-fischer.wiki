@@ -234,7 +234,7 @@ Es werden die Schlagworte folgendermassen unterschieden:
 
 - Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: 
 
-- Darauf achten, dass whitespaces nicht in den Auszeichungen stehen: Beispiel: 
+- Darauf achten, dass whitespaces nicht in den Auszeichungen stehen: 
 
 FALSCH:
 
