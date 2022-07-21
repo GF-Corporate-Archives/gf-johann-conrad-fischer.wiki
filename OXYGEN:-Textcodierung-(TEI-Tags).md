@@ -142,7 +142,7 @@ Beispiel:
 `<placeName ref="gfa-places-142" type="itinerar" when="1814-08-06" n="1"></placeName>` 
 
 
-Bei Orten auf dem Itinerar, deren Koordinaten unbekannt oder unpassend sind, das Attribut `subtype="no_location"`verwenden
+Bei Orten auf dem Itinerar, deren Koordinaten unbekannt oder unpassend sind, das Attribut `subtype="no_location"`verwenden.
 
 
 **Personenverweis** 
