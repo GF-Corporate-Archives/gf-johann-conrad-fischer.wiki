@@ -232,6 +232,16 @@ Es werden die Schlagworte folgendermassen unterschieden:
 
 ## Weiteres
 
-Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: 
+- Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: 
+
+- Darauf achten, dass whitespaces nicht in den Auszeichungen stehen: Beispiel: 
+
+FALSCH:
+
+```Den <date when="1851-06-21" type="travelday"> 21. Juny. </date> Nach```
+
+RICHTIG:
+
+```Den <date when="1851-06-21" type="travelday">21. Juny</date>. Nach```
 
 
