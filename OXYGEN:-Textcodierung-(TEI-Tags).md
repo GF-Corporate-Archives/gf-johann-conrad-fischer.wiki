@@ -74,6 +74,8 @@ Bezeichnet Anfang und Ende einer Einteilung. Kann mit `type=""` spezifiziert wer
 
 Bezeichnet Anfang und Ende einer Einteilung, wobei `n="x"` für die Seitenzahl der neu beginnenden Seite steht, und `facs="https://www.e-rara.ch/ebs/content/zoom/x"` die Verknüpfung zur entsprechenden Seite auf e-rara darstellt.
 
+ACHTUNG: Leerzeichen nach dem letzten Wort der Seite und Leerzeichen vor dem ersten Wort der nächsten Seite beibehalten.
+
 **Paragraph** 
  
 `<p></p>` 
