@@ -1,10 +1,15 @@
 ## API Token
-Die Bilder werden im Archiv GFD: Georg Fischer Dokumentation gesammelt. Dieses Archiv ist gesperrt. Deshalb wurde ein User reisetagebuecher angelegt, ein api_token erstellt und dieses Archiv für diesen User freigegeben. Bei API Anfragen auf die Anton Objekte in diesem Archiv ist deshalb der `?api_token=...` mitzugeben.
+Die Bilder werden im Archiv GFD: Georg Fischer Dokumentation gesammelt. Dieses Archiv ist gesperrt. Deshalb wurde ein User `reisetagebuecher` angelegt, ein api_token erstellt und dieses Archiv für diesen User freigegeben. Bei API Anfragen auf die Anton Objekte in diesem Archiv ist deshalb der `?api_token=...` mitzugeben.
 
 ## TEI
 filenames: `archives-actors-tei.xml`, `archives-keywords-tei.xml`, `archives-places-tei.xml`  
 
   https://archives.georgfischer.com/tei/download/{filename}
+
+Mit api_token können die Daten neu erzeugt werden: 
+
+  https://archives.georgfischer.com/tei/refresh
+
 
 ## Api Json
 `api/actors`, `api/places`, `api/keywords`, `api/objects` sollten wie dokumentiert funktionieren und ohne Einschränkungen funktionieren.   
