@@ -17,7 +17,7 @@ vgl. https://kraenzle-ritter.github.io/anton-documentation/api/
 
 ## Bilder
 
-Wenn ein Datensatz eine Resource hat, deren provider "anton image" ist bzw. dessen Textinhalt von `/list/bibl/ref` "anton image" ist. Dann gibt es in Anton en Bild. Das `@target` verweis auf das AntonObject, also den Datensatz, der das Bild enthält.
+Wenn ein Datensatz eine Resource hat, deren provider "anton image" ist bzw. dessen Textinhalt von `/list/bibl/ref` "anton image" ist. Dann gibt es in Anton en Bild. Das `@target` verweist auf das AntonObject, also den Datensatz, der das Bild enthält.
 
 `object_id` = 127170
 ```
