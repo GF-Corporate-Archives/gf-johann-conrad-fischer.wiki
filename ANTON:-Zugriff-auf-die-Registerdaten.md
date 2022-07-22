@@ -11,7 +11,7 @@ Mit api_token können die Daten neu erzeugt werden:
   https://archives.georgfischer.com/tei/refresh
 
 
-## Api Json
+## Api JSON
 `api/actors`, `api/places`, `api/keywords`, `api/objects` sollten wie dokumentiert funktionieren und ohne Einschränkungen funktionieren.   
 
 ## Bilder
