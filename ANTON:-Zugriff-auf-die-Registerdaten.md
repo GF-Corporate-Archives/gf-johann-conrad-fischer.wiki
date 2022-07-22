@@ -4,11 +4,14 @@ Die Bilder werden im Archiv GFD: Georg Fischer Dokumentation gesammelt. Dieses A
 ## TEI
 filenames: `archives-actors-tei.xml`, `archives-keywords-tei.xml`, `archives-places-tei.xml`  
 
-  https://archives.georgfischer.com/tei/download/{filename}
+- https://archives.georgfischer.com/api/tei/download/archives-actors-tei.xml
+- https://archives.georgfischer.com/api/tei/download/archives-places-tei.xml
+- https://archives.georgfischer.com/api/tei/download/archives-keywords-tei.xml
+
 
 Mit api_token können die Daten neu erzeugt werden: 
 
-  https://archives.georgfischer.com/tei/refresh
+  https://archives.georgfischer.com/api/tei/refresh
 
 
 ## Api JSON
