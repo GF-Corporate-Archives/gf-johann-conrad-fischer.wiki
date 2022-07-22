@@ -12,7 +12,8 @@ Mit api_token können die Daten neu erzeugt werden:
 
 
 ## Api JSON
-`api/actors`, `api/places`, `api/keywords`, `api/objects` sollten wie dokumentiert funktionieren und ohne Einschränkungen funktionieren.   
+`api/actors`, `api/places`, `api/keywords`, `api/objects` sollten wie dokumentiert funktionieren und ohne Einschränkungen funktionieren.  
+vgl. https://kraenzle-ritter.github.io/anton-documentation/api/ 
 
 ## Bilder
 
