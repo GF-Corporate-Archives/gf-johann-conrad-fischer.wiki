@@ -225,7 +225,7 @@ Ehemals unabhängige Ortschaften, die mittlerweile anderen Ortschaften eingeglie
 
 _Beispiel: Travemünde (Lübeck)_
 
-Brücken werden unter der Kategorie "Fleck, Gebäude, Hof" verzeichnet. 
+Brücken werden unter der Kategorie "Strasse, Brücke" verzeichnet. 
 
 Inseln werden unter ? verzeichnet.
 
