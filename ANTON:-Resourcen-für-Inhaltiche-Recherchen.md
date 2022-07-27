@@ -12,7 +12,7 @@
 
 ### Technikgeschichte
 
-- Otto Lueger (Hrsg.): Lexikon der gesamten Technik. 2. Auflage, 1904–1920. [(Link)](https://technik.de-academic.com/)
+- Otto Lueger (Hrsg.): Lexikon der gesamten Technik. 2. Auflage, 1904–1920. [(Link)](https://technik.de-academic.com/).
 
 
 ## Externe Kontakte & Anfragen 
