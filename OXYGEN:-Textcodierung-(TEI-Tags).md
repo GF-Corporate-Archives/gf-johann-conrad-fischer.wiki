@@ -179,6 +179,11 @@ Bezeichnet Anfang und Ende einer Anmerkung.
 `<date when="x"></date>` 
 
 Bezeichnet Anfang und Ende einer Datumsangabe, wobei `when="x"` das Datum im Format yyyy-mm-dd spezifiziert. 
+
+Für Uhrzeiten wird das Format Wc3 verwendet: 0001-01-01T00:00:00 wobei die Uhrzeit in UST (Universal Standard Time) angegeben wird:
+
+- Beispiel: 
+```"Den 9. in der Nacht, oder vielmehr <date when="1814-08-10T02:00:00-02:00"></date>den 10. Morgens um zwei Uhr</date>, kamen wir in Nancy an"```
  
 Handelt es sich bei der Datumsangabe um einen Reisetag, so wird das mit `type="travelday"`gekennzeichnet. 
 
