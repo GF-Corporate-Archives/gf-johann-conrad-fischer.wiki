@@ -60,7 +60,7 @@ Aufgrund der Natur des Textes als Tagebuch bildet die Gliederung nach Reisetag d
 
 Bezeichnet Anfang und Ende eines Reisetages. 
 
-Mit `<head></head>` wird für jede <div> ein eigener Titel gesetzt. 
+Mit `<head></head>` wird für jede `<div>` ein eigener Titel gesetzt. 
 
 Beispiel:
 
