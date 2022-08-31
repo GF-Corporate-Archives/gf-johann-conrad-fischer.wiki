@@ -1,7 +1,7 @@
 Liste der Verwendeten Institutionen, Publikationen, etc. für Bilder und weiteres
 
 
-##Bildquellen
+# Bildquellen
 
 Alphabetische Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzierungsbestimmungen.
 
