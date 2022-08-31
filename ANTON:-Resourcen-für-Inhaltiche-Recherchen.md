@@ -19,7 +19,7 @@
 
 ### England
 
-- J. M. W. Turner: Picturesque Views in England and Wales. 1827–38 [(Link])(https://www.tate.org.uk/art/artworks/turner-wallis-allen-picturesque-views-in-england-and-wales-65617/10)
+- J. M. W. Turner: Picturesque Views in England and Wales. 1827–38 [(Link)](https://www.tate.org.uk/art/artworks/turner-wallis-allen-picturesque-views-in-england-and-wales-65617/10)
 
 ## Externe Kontakte & Anfragen 
 
