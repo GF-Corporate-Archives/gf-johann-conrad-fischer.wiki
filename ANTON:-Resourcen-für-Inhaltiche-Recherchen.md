@@ -3,7 +3,7 @@
 ### UK
 
 - Historical Directories of England & Wales [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4)
-- British Newspaper Archive [Link]/https://www.britishnewspaperarchive.co.uk/)
+- British Newspaper Archive [Link](https://www.britishnewspaperarchive.co.uk/)
 
 ### London 
 
