@@ -19,7 +19,7 @@ Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzie
    <tr>
       <td>bibliothèque numérique limédia</td>
       <td>Licence Ouverte / Open License</td>
-      <td>(https://galeries.limedia.fr/foire-aux-questions/)</td>
+      <td>https://galeries.limedia.fr/foire-aux-questions/</td>
       <td></td>
    </tr>
    <tr>
