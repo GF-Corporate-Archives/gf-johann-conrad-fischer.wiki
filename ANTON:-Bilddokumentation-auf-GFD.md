@@ -63,7 +63,7 @@ Referenzbeispiele:
     <tr>
       <td>Form und Inhalt</td>
       <td>Beschreibung des Werks im Format [Werksbeschreibung], [Entstehungsdatum] // Maler: [Author des Werks] // Standort: [Institution und wo vorhanden Inventar-Nr.] </td>
-      <td> Beim Author ersetze "Maler" für "Fotograph", "Bildhauer" etc.</td>
+      <td> Beim Author ersetzen "Maler" für "Fotograph", "Bildhauer" etc. Wenn Künstler und Standort nicht bekannt, dann ausgeschrieben "unbekannt".</td>
       <td>Portrait von Leonhard Euler, 1753 // Maler: Emmanuel Handmann // Standort: Kunstmuseum Basel, Inv. 276</td>
     </tr>
  <tr>
