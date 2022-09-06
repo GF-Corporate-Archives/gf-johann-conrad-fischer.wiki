@@ -16,6 +16,9 @@ Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzie
   </thead>
   <tbody>
    <tr>
+      <th>Institution</th>
+      <th>Lizenz</th>
+      <th>Link</th>
    </tr>
   </tbody>
 </table>
