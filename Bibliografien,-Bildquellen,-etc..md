@@ -12,13 +12,29 @@ Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzie
       <th>Institution</th>
       <th>Lizenz</th>
       <th>Link</th>
+      <th>Extra</th>
     </tr>
   </thead>
   <tbody>
    <tr>
       <td>bibliothèque numérique limédia</td>
-      <td>Lizenz</td>
+      <td>Licence Ouverte / Open License</td>
       <td>https://galeries.limedia.fr/foire-aux-questions/</td>
+   </tr>
+   <tr>
+      <td>cartorum.fr</td>
+      <td>Creative Commons CC BY-SA 3.0</td>
+      <td>https://cartorum.fr/cgu.html</td>
+   </tr>
+   <tr>
+      <td>Paris Musées</td>
+      <td>Creative  Commons  Zero</td>
+      <td>https://github.com/GF-Corporate-Archives/gf-johann-conrad-fischer/files/9462273/bonnesutilisations_opencontent_parismusees_fr_en_es.pdf</td>
+   </tr>
+   <tr>
+      <td>Tate Britain</td>
+      <td>CC-BY-NC-ND 3.0 (Unported): © Tate</td>
+      <td>https://www.tate.org.uk/about-us/policies-and-procedures/creative-commons-licences-tate</td>
    </tr>
   </tbody>
 </table>
