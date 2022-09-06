@@ -17,7 +17,7 @@ Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzie
   </thead>
   <tbody>
    <tr>
-      <td>Bibliothèque numérique limédia</td>
+      <td>Bibliothèque numérique Limédia</td>
       <td>Licence Ouverte / Open License</td>
       <td>
 
