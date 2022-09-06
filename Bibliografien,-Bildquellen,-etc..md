@@ -3,7 +3,22 @@ Liste der Verwendeten Institutionen, Publikationen, etc. für Bilder und weitere
 
 # Bildquellen
 
-Alphabetische Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzierungsbestimmungen.
+Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzierungsbestimmungen.
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Institution</th>
+      <th>Lizenz</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+   <tr>
+   </tr>
+  </tbody>
+</table>
 
 - bibliothèque numérique limédia [(Link)](https://galeries.limedia.fr/foire-aux-questions/)
 - cartorum.fr [(Link)](https://cartorum.fr/cgu.html)
