@@ -21,7 +21,7 @@ Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzie
       <td>Licence Ouverte / Open License</td>
       <td>
 
-(https://galeries.limedia.fr/foire-aux-questions/)
+https://galeries.limedia.fr/foire-aux-questions/
 
 </td>
       <td></td>
