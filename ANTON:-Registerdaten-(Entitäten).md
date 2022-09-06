@@ -281,7 +281,7 @@ Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und
 
 ### Einträge im Feld "Beschreibung"
 
-Der Erste Satz wird wie in Enzyklopädien ohne Verg geschrieben und beinhaltet nur die wesentlichste Beschreibung des Ortes/Person/Schlagwort. Es folgt ein Absatz (in Markdown mit #) und alle weiteren Angaben. Diese können verschieden lang oder kurz sein, aber sollen eine Erklärung der Beziehung des Keywords mit Johann Conrad Fischer beinhalten. 
+Der Erste Satz wird wie in Enzyklopädien ohne Verb geschrieben und beinhaltet nur die wesentlichste Beschreibung des Ortes/Person/Schlagwort. Es folgt ein Absatz (in Markdown mit #) und alle weiteren Angaben. Diese können verschieden lang oder kurz sein, aber sollen eine Erklärung der Beziehung des Keywords mit Johann Conrad Fischer beinhalten. 
 
 Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgaben sind darauf anschliessend eingefügt. 
 
