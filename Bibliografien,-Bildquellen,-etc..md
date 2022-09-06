@@ -18,7 +18,7 @@ Liste der institutionellen Bildquellen mit Link zu ihren Copyright- und Lizenzie
    <tr>
       <td>bibliothèque numérique limédia</td>
       <td>Lizenz</td>
-      <td>[(Link)](https://galeries.limedia.fr/foire-aux-questions/)</td>
+      <td>https://galeries.limedia.fr/foire-aux-questions/</td>
    </tr>
   </tbody>
 </table>
