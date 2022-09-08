@@ -5,6 +5,7 @@
 - Historical Directories of England & Wales [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4)
 - British Newspaper Archive [(Link)](https://www.britishnewspaperarchive.co.uk/)
 - Baines: History of the cotton manufacture in Great Britain [(Link)](https://archive.org/details/historyofcottonm00bainrich)
+- Pigot & Dean's New Directory of Manchester and Salford, 1821-22 [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4/id/167165/)
 
 ### London 
 
