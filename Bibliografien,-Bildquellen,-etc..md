@@ -1,4 +1,4 @@
-Liste der Verwendeten Institutionen, Publikationen, etc. für Bilder und weiteres
+Liste der Verwendeten Institutionen, Publikationen, etc. für Bilder und weiteres.
 
 
 # Bildquellen
