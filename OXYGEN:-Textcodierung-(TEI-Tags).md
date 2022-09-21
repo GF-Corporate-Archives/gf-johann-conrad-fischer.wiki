@@ -81,7 +81,9 @@ Wenn der Text in der Einteilung ein `<date>`mit `@type="travelday"` enthält, da
  
 `<pb n="x" facs="https://www.e-rara.ch/ebs/content/zoom/x"/>` 
 
-Bezeichnet Anfang und Ende einer Einteilung, wobei `n="x"` für die Seitenzahl der neu beginnenden Seite steht, und `facs="https://www.e-rara.ch/ebs/content/zoom/x"` die Verknüpfung zur entsprechenden Seite auf e-rara darstellt.
+Bezeichnet Anfang und Ende einer Einteilung, wobei `n="x"` für die Seitenzahl der neu beginnenden Seite steht, und `facs="https://www.e-rara.ch/ebs/content/zoom/x"` die Verknüpfung zur entsprechenden Seite auf e-rara darstellt. Führt der Seitenumbruch zu einer Worttrennung, soll im command `break="no"`ergänzt werden, und das Trennzeichen gelöscht werden.
+
+Ein Seitenumbruch sollte immer in einen Paragraphen eingebettet werden. 
 
 ACHTUNG: Leerzeichen nach dem letzten Wort der Seite und Leerzeichen vor dem ersten Wort der nächsten Seite beibehalten.
 
