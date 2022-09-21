@@ -17,6 +17,10 @@ Vorgehensweise File-Management:
 - die bearbeitete File von *sources-online* als .xml Datei herunterladen
 - Die heruntergeladene Datei in den Github-Ordner *src* ablegen. Wenn die Frage auftaucht: "Bestehende Datei ersetzen?" ==> JA
 
+## Website-Demo
+
+```https://demo.teipublisher.com/exist/apps/gf-tagebuecher/itinerary/reisetagebuch-01.xml?root=1.4.4.2```
+
 
 
 # Einzeiler
