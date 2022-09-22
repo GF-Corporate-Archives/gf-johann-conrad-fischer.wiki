@@ -1,4 +1,4 @@
-## Publikationen
+## Publikationen und Websites
 
 ### UK
 
@@ -6,6 +6,7 @@
 - British Newspaper Archive [(Link)](https://www.britishnewspaperarchive.co.uk/)
 - Baines: History of the cotton manufacture in Great Britain [(Link)](https://archive.org/details/historyofcottonm00bainrich)
 - Pigot & Dean's New Directory of Manchester and Salford, 1821-22 [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4/id/167165/)
+- Yorkshire Industrial Heritage [(Link)](https://yorkshire.u08.eu/): Sehr gut für Infos & Koordinaten von Fabriken in Leeds, Sheffield.
 
 ### London 
 
