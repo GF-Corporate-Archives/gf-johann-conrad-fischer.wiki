@@ -2,11 +2,12 @@
 
 ### UK
 
-- Historical Directories of England & Wales [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4)
-- British Newspaper Archive [(Link)](https://www.britishnewspaperarchive.co.uk/)
-- Baines: History of the cotton manufacture in Great Britain [(Link)](https://archive.org/details/historyofcottonm00bainrich)
-- Pigot & Dean's New Directory of Manchester and Salford, 1821-22 [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4/id/167165/)
+- Historical Directories of England & Wales [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4).
+- British Newspaper Archive [(Link)](https://www.britishnewspaperarchive.co.uk/).
+- Baines: History of the cotton manufacture in Great Britain [(Link)](https://archive.org/details/historyofcottonm00bainrich).
+- Pigot & Dean's New Directory of Manchester and Salford, 1821-22 [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4/id/167165/).
 - Yorkshire Industrial Heritage [(Link)](https://yorkshire.u08.eu/): Sehr gut für Infos & Koordinaten von Fabriken in Leeds, Sheffield.
+- Samuel Smiles: Industrial Biography. Iron Workers and Tool Makers. New edition. J. Murray, London 1879 [(https://www.gutenberg.org/ebooks/404)].
 
 ### London 
 
@@ -23,7 +24,7 @@
 
 ### England
 
-- J. M. W. Turner: Picturesque Views in England and Wales. 1827–38 [(Link)](https://www.tate.org.uk/art/artworks/turner-wallis-allen-picturesque-views-in-england-and-wales-65617/10)
+- J. M. W. Turner: Picturesque Views in England and Wales. 1827–38 [(Link)](https://www.tate.org.uk/art/artworks/turner-wallis-allen-picturesque-views-in-england-and-wales-65617/10).
 
 ## Externe Kontakte & Anfragen 
 
