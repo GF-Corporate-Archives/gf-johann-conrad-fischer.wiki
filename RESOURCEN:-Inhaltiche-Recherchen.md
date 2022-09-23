@@ -7,7 +7,7 @@
 - Baines: History of the cotton manufacture in Great Britain [(Link)](https://archive.org/details/historyofcottonm00bainrich).
 - Pigot & Dean's New Directory of Manchester and Salford, 1821-22 [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4/id/167165/).
 - Yorkshire Industrial Heritage [(Link)](https://yorkshire.u08.eu/): Sehr gut für Infos & Koordinaten von Fabriken in Leeds, Sheffield.
-- Samuel Smiles: Industrial Biography. Iron Workers and Tool Makers. New edition. J. Murray, London 1879 [(https://www.gutenberg.org/ebooks/404)].
+- Samuel Smiles: Industrial Biography. Iron Workers and Tool Makers. New edition. J. Murray, London 1879 [(Link)](https://www.gutenberg.org/ebooks/404).
 
 ### London 
 
