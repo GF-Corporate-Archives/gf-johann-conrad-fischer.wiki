@@ -144,7 +144,15 @@ Bezeichnet Anfang und Ende eines Querverweises, wobei `ref="gfa-places-x">` die 
 
 Handelt es sich bei dem Verweis um einen Ort auf dem Itinerar, so wird das mit `type="itinerar"` gekennzeichnet, und mit `when="yyyy-mm-dd"`wird das Reisedatum vermerkt. 
 
-Bei mehreren Orten pro Datum die Reihenfolge mit 'n="1, 2, etc."' markieren, wenn die Reihenfolge der Ortsnamen im Text NICHT der tatsächlichen Chronologie entsprechen. 
+Die Reihenfolge der Stationen auf dem Itinerar wird mit 'n="1, 2, etc."' markiert. 
+
+Beispiel:
+`<placeName ref="gfa-places-142" type="itinerar" when="1814-08-06" n="1"></placeName>` 
+
+Alle Stationen MÜSSEN mit einem "n" getaggt sein, aber nicht alle müssen mit einem Datum getaggt sein. 
+
+Beispiel: `Den 1. Juni verreisete ich von Montbeillard über Belfort nach Paris, woselbst ich den 4. Nachmittags um 2 Uhr anlangte.` Belfort hat kein bestimmtes datum, aber ist in der Abfolge der `n's` zwischen Montbeillard und Paris.
+
 
 Beispiel:
 `<placeName ref="gfa-places-142" type="itinerar" when="1814-08-06" n="1"></placeName>` 
