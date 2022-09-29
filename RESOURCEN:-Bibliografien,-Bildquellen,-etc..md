@@ -58,10 +58,10 @@ https://www.tate.org.uk/about-us/policies-and-procedures/creative-commons-licenc
 All use of Tate images under Creative Commons is checked by Tate. Please email us about how you plan to use the work at [creativecommons@tate.org.uk](mailto:creativecommons@tate.org.uk). Thank you.</td>
    </tr>
    <tr> 
-     <td></td>
-<td></td>
-<td></td>
-<td></td>
+     <td>National Library of Scotland</td>
+     <td>CC-BY-NC-SA</td>
+     <td>https://maps.nls.uk/copyright.html</td>
+     <td>Please apply the credit line 'Reproduced with the permission of the National Library of Scotland' wherever you re-use map images.</td>
    </tr>
   </tbody>
 </table>
