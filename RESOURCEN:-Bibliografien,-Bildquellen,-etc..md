@@ -57,5 +57,11 @@ https://www.tate.org.uk/about-us/policies-and-procedures/creative-commons-licenc
       <td> © Tate; Non Derivative Work (ND). This means that the image has not been re-sized, altered, cropped or changed before sharing.
 All use of Tate images under Creative Commons is checked by Tate. Please email us about how you plan to use the work at [creativecommons@tate.org.uk](mailto:creativecommons@tate.org.uk). Thank you.</td>
    </tr>
+   <tr> 
+     <td></td>
+<td></td>
+<td></td>
+<td></td>
+   </tr>
   </tbody>
 </table>
