@@ -60,7 +60,11 @@ All use of Tate images under Creative Commons is checked by Tate. Please email u
    <tr> 
      <td>National Library of Scotland:Ordnance Survey Maps</td>
      <td>CC-BY-NC-SA</td>
-     <td>https://maps.nls.uk/copyright.html</td>
+     <td>
+
+https://maps.nls.uk/copyright.html
+
+</td>
      <td>Please apply the credit line 'Reproduced with the permission of the National Library of Scotland' wherever you re-use map images.</td>
    </tr>
   </tbody>
