@@ -189,7 +189,7 @@ Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifizi
 
 `xml:id="p_XX"`(XX=die Seitenzahl)
 
-Im Attribut `target`wird geschrieben: `target="p_XX`. 
+Im Attribut `target`wird geschrieben: `target="p_XX"`. 
 
 
 ## Inhaltliche Angaben
