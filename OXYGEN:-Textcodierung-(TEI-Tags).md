@@ -183,7 +183,13 @@ Bezeichnet Anfang und Ende eines Sachverweises, wobei `ref="gfa-keywords-x">` di
  
 `<ref type="cross" target="x"></ref>.` 
 
-Bezeichnet Anfang und Ende eines Querverweises im Text, wobei `target="x"`das Objekt des Verweises identifiziert. 
+Bezeichnet Anfang und Ende eines Querverweises im Text, wobei `target="x"`das Objekt des Verweises identifiziert und auf eine `xml:id` verweist. 
+
+Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifiziert werden. Handelt es sich beispielsweise um einen Verweis auf eine Textstelle im selben Tagebuch, dann muss im `pb` der verwiesenen Tagebuchseite folgendes hinzugefügt werden: 
+
+`xml:id="p_XX"`(XX=die Seitenzahl)
+
+Im Attribut `target`wird geschrieben: `target="p_XX`. 
 
 
 ## Inhaltliche Angaben
