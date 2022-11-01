@@ -145,7 +145,7 @@ Referenzbeispiele:
     <tr>
       <td>Beschreibung</td>
       <td>Beschreibung von Ortstyp und Lokalisierung</td>
-      <td>v.a. relevant bei historischen Ort</td>
+      <td>v.a. relevant bei historischen Ort // Bei Orten mit dem Attribut `cert="0"`, nach Rautetaste anmerken: "Geolokalisierung rekonstruiert".</td>
       <td>[Ort "Jugoslawien"] Ehemaliger Staat auf dem Balkan</td>
     </tr>
     <tr>
