@@ -286,5 +286,5 @@ RICHTIG:
 
 ```Den <date when="1851-06-21" type="travelday">21. Juny</date>. Nach```
 
-- Errata am Ende der Druck-Editionen: Der Text wird gemäss den Errata-Angaben korrigiert und es wird an der Stelle eine Fussnote gesetzt mit der Anmerkung: "Errata aus Erstdruck, siehe [Link zur Errata-Seite auf Erara).
+- Errata am Ende der Druck-Editionen: Der Text wird gemäss den Errata-Angaben korrigiert und es wird an der Stelle eine Fussnote gesetzt mit der Anmerkung: "Errata aus Erstdruck, siehe [Link zur Errata-Seite auf Erara)."
 
