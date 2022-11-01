@@ -90,6 +90,9 @@ Referenzbeispiele:
 * Grossenhain ([ID 1484](https://archives.georgfischer.com/places/1484))
 * Thüringen ([ID 1481](https://archives.georgfischer.com/places/1481))
 
+WICHTIG: 
+ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über Geonames direkt, neu angelegt auf Geonames, oder direkt auf Anton (TBC.).
+
 <table>
   <thead>
     <tr>
