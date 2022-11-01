@@ -274,7 +274,7 @@ Es werden die Schlagworte folgendermassen unterschieden:
 
 ## Weiteres
 
-- Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: 
+- Die Anmerkungen in der Schib-Edition werden an folgender Stelle wiedergegeben: (TBC)
 
 - Darauf achten, dass whitespaces nicht in den Auszeichungen stehen: 
 
@@ -286,4 +286,5 @@ RICHTIG:
 
 ```Den <date when="1851-06-21" type="travelday">21. Juny</date>. Nach```
 
+- Errata am Ende der Druck-Editionen: Der Text wird gemäss den Errata-Angaben korrigiert und es wird an der Stelle eine Fussnote gesetzt mit der Anmerkung: "Errata aus Erstdruck, siehe [Link zur Errata-Seite auf Erara).
 
