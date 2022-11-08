@@ -15,10 +15,16 @@
 - Kent's Directory for the Year 1794. Cities of London and Westminster, & Borough of Southwark. 62nd edn. London: R. and H. Causton, 1794. 
 - Declaration of the Merchants, Bankers, Traders, and Other Inhabitants of London. London: Printed at the Philanthropic Reform, St. George's Field, 1795 [(Link)](https://books.google.ch/books?id=kB2HLew9GmUC).
 - The Post Office Annual Directory, 15. Ed., London: B. Critchett, 1814 [(Link)](https://hdl.handle.net/2027/njp.32101041607647).
+- Maps of Early Modern London [(Link)](https://mapoflondon.uvic.ca/)
+
 
 ### Technikgeschichte
 
 - Otto Lueger (Hrsg.): Lexikon der gesamten Technik. 2. Auflage, 1904–1920. [(Link)](https://technik.de-academic.com/).
+
+### Alte Karten
+
+- Old Maps Online [(Link)](https://www.oldmapsonline.org/)
 
 
 ## Bildersuche
