@@ -33,7 +33,7 @@ Referenzbeispiele:
     <tr>
       <td>Laufzeit</td>
       <td>Datierung des Werks</td>
-      <td> Eintrag im Format "von-bis", ungefähre Datierungen mit "ca." möglich</td>
+      <td> Eintrag im Format "von-bis", ungefähre Datierungen mit "ca." möglich // WICHTIG: Jeder Eintrag braucht eine Laufzeit, wenn die Daten nicht bekannt sind, muss man schätzen</td>
       <td>1753</td>
     </tr>
     <tr>
