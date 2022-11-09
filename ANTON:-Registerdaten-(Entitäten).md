@@ -299,6 +299,7 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 - Personen oder Gruppen als Nationalität bezeichnet (Araber, Türke) = Ortsschlagworte 
 - Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure 
 - Fiktive Orte (Paradies, Fegefeuer, Hogwarts) = TBD (Liste führen)
+- Ehemalige Gebietskörperschaften (Grossherzogum Baden, DDR, Polen-Litauen) = Orte
 - Schlachten (Waterloo) = Als Ereignis in Keywords und (falls im Text vorkommend) als Schlachtfeld in Orte.
 
 
