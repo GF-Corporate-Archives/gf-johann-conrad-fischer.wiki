@@ -290,8 +290,17 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 
 ### Spezialfälle bei der Ortstypisierung
 
-- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysyre) = Berg, Hügel, Felsen
+- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen
 - Brücken = Strasse, Eisenbahnlinie
+- Quartier, Stadtteil = Stadt, Dorf
+
+### Sonderfälle Actors, Places, Keywords
+
+- Personen oder Gruppen als Nationalität bezeichnet (Araber, Türke) = Ortsschlagworte 
+- Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure 
+- Fiktive Orte (Paradies, Fegefeuer, Hogwarts) = TBD (Liste führen)
+
+
 
 ### Bibliographische Angaben 
 
