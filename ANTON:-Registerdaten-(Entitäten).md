@@ -47,7 +47,7 @@ Referenzbeispiele:
     <tr>
       <td>von/bis</td>
       <td>Lebensdaten in Form [JJJJ-MM-TT]</td>
-      <td>wenn nur Jahr bekannt für Monat und Tag "xxxx-00-00" setzen</td>
+      <td>wenn nur Jahr bekannt für Monat und Tag "xxxx-00-00" setzen // Bei Vorchristlichen Daten leerlassen und Lebensdaten in Beschreibung nehmen</td>
       <td>1734-12-20</td>
     </tr>
     <tr>
