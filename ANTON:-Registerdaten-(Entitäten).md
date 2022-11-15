@@ -297,7 +297,7 @@ Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und
       <tr>
         <th>Provider</th>
         <th>Name des Providers</th>
-        <th>"Wikipedia (en); wikipedia (fr)"</th>
+        <th>wikipedia (en); wikipedia (fr)</th>
        </tr>
       <tr>
         <th>Provider ID</th>
