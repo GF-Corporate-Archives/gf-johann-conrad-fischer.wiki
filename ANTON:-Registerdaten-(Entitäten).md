@@ -281,6 +281,37 @@ Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und
 </table>
 
 
+### Manuelle Verlinkung von externen Links 
+
+Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und die Felder folgendermassen ausfüllen:
+
+<table>
+   <thead>
+      <tr>
+        <th>Feld</th>
+        <th>Inhalt</th>
+        <th>Beispiel</th>
+      </tr>
+    </thead>
+     <tbody>
+      <tr>
+        <th>Provider</th>
+        <th>Name des Providers</th>
+        <th>"Wikipedia (en); wikipedia (fr)"</th>
+       </tr>
+      <tr>
+        <th>Provider ID</th>
+        <th>Der letzte Teil des Links</th>
+        <th>Royal_Exchange,_Manchester</th>
+       </tr>
+      <tr>
+        <th>URL</th>
+        <th>Permalink der Seite</th>
+        <th>https://en.wikipedia.org/wiki/Royal_Exchange,_Manchester</th>
+       </tr>
+   </tbody>
+</table>
+
 
 ### Einträge im Feld "Beschreibung"
 
