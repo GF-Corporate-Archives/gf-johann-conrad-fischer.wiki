@@ -66,6 +66,7 @@ Beispiel:
 
 `<head>Wanderjahre Frankfurt bis Chemniz, Frühjahr 1792 bis Frühjahr 1793</head>`
 
+
 ## Allgemeine Text-Elemente
 
 **Einteilung** 
@@ -136,6 +137,7 @@ Die Ortsnamen und Personennamen werden nicht kursiv wiedergegeben. Über andere 
 
 `<formula></formula>`
 
+
 ## Verweise
 
 **Ortsverweis** 
@@ -196,6 +198,8 @@ Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifizi
 
 Im Attribut `target`wird geschrieben: `target="p_XX"`. 
 
+Für Querverweise in andere Tagebücher als `xml:id` der Dateiname der Tagebuch-xml-Datei verwenden.
+
 
 ## Inhaltliche Angaben
 
@@ -224,7 +228,7 @@ Weitere mögliche Attribute (statt when=""):
 - `notBefore=""` und `notAfter=""` == Wenn ein TAQ oder TPQ bekannt ist
 - `from=""` und `to=""` == bei einer Zeitdauer mit bekanntem Anfangs- und Enddatum
 
-**Personangaben**
+**Personenangaben**
 
 Die Personennamen folgen der Schreibweise der DNB oder des HLS. 
 
