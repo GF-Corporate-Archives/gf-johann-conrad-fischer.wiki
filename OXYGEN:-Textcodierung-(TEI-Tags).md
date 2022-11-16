@@ -2,7 +2,7 @@
 
 Der Tagebuch-Text wird im TEI durch folgende Commands Strukturiert: 
 
-## Gesamtstruktur
+## Dateistruktur
 
 **Header** 
  
@@ -98,7 +98,7 @@ Bezeichnet Anfang und Ende eines Paragraphen.
 Die Textcodierung ist gegenüber der Vorlage Paragraphengenau aber nicht nicht Zeilengenau. 
 
 
-## Text-Darstellungs-Elemente
+## Text-Darstellung
 
 **Überschrift** 
  
@@ -131,6 +131,10 @@ Zur Präzisierung der Plazierung der Marginalie im Text, siehe (https://tei-c.or
 `<emph rend="italic"></emph>`
 
 Die Ortsnamen und Personennamen werden nicht kursiv wiedergegeben. Über andere Fälle wird individuell entschieden (Direkte Rede: Beispiel TB 1814, S. 89, 90). 
+
+**Formeln**
+
+`<formula></formula>`
 
 ## Verweise
 
