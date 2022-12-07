@@ -318,6 +318,7 @@ Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und
 Der Erste Satz wird wie in Enzyklopädien ohne Verb geschrieben und beinhaltet nur die wesentlichste Beschreibung des Ortes/Person/Schlagwort. Es folgt ein Absatz (in Markdown mit #) und alle weiteren Angaben. Diese können verschieden lang oder kurz sein (max. 150 Zeichen!), aber sollen eine Erklärung der Beziehung des Keywords mit Johann Conrad Fischer beinhalten. 
 
 Andere Namensformen oder Namen in anderen Sprachen kommen ans Ende der Beschreibung (hinter ein Rautensymbol #).
+
 Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgaben sind darauf anschliessend eingefügt. 
 
 ### Spezialfälle bei der Ortstypisierung
