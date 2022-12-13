@@ -21,7 +21,7 @@
 ### Technikgeschichte
 
 - Otto Lueger (Hrsg.): Lexikon der gesamten Technik. 2. Auflage, 1904–1920. [(Link)](https://technik.de-academic.com/).
-- Walter Taenzler: Der Wortschatz des Maschinenbaus im 16., 17. u. 18. Jahrhundert. Inaugural-Dissertation zur Erlangung der Doktorwürde genehmingt von der philosophischen Fakultät an der Rheinischen Friedrich Willhelms-Universität zu Bonn, 1955.
+- Walter Taenzler: Der Wortschatz des Maschinenbaus im 16., 17. u. 18. Jahrhundert. Inaugural-Dissertation zur Erlangung der Doktorwürde genehmingt von der philosophischen Fakultät an der Rheinischen Friedrich Willhelms-Universität zu Bonn, 1955 (EB C 513).
 
 ### Alte Karten
 
