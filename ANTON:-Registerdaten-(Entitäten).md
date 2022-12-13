@@ -205,7 +205,7 @@ Referenzbeispiele:
     <tr>
       <td>Label (de)</td>
       <td>[Name]</td>
-      <td>Bei Kunstwerken: [Titel des Kunstwerks] von [Nachnahme des Kunstschaffenden]</td>
+      <td> Moderne Schreibweise (Zylinder statt Cylinder) // Bei Kunstwerken: [Titel des Kunstwerks] von [Nachnahme des Kunstschaffenden]</td>
       <td>Amor und Psyche von Sergel</td>
     </tr>
     <tr>
