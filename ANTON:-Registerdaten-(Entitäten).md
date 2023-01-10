@@ -326,6 +326,7 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 - Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen
 - Brücken = Strasse, Eisenbahnlinie
 - Quartier, Stadtteil = Stadt, Dorf
+- Kleine u. Mittlere Inseln = Park, Flächen
 
 ### Sonderfälle Actors, Places, Keywords
 
