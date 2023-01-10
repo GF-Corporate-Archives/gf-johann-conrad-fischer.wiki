@@ -331,10 +331,11 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 ### Sonderfälle Actors, Places, Keywords
 
 - Personen oder Gruppen als Nationalität bezeichnet (Araber, Türke) = Ortsschlagworte 
-- Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure 
+- Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure
+- Gekrönte Häupter: Punkt nach der Nummer, und Klammer des Landes
 - Fiktive Orte (Paradies, Fegefeuer, Hogwarts) = TBD (Liste führen)
 - Ehemalige Gebietskörperschaften (Grossherzogum Baden, DDR, Polen-Litauen) = Orte
-- Schlachten (Waterloo) = Als Ereignis in Keywords und (falls im Text vorkommend) als Schlachtfeld in Orte.
+- Schlachten (Waterloo) = Als Ereignis in Keywords und (falls im Text vorkommend) als Schlachtfeld in Orte
 
 
 
