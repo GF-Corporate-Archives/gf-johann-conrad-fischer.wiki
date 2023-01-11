@@ -2,6 +2,7 @@
 
 ### UK
 
+- Grace's Guide to British Industrial History [(Link)](https://www.gracesguide.co.uk/Main_Page)
 - Historical Directories of England & Wales [(Link)](https://specialcollections.le.ac.uk/digital/collection/p16445coll4).
 - British Newspaper Archive [(Link)](https://www.britishnewspaperarchive.co.uk/).
 - Baines: History of the cotton manufacture in Great Britain [(Link)](https://archive.org/details/historyofcottonm00bainrich).
