@@ -84,6 +84,10 @@ Stoughton, Bradley. The Metallurgy of Iron and Steel. New York [etc.] : McGraw
 
 - J. M. W. Turner: Picturesque Views in England and Wales. 1827–38 [(Link)](https://www.tate.org.uk/art/artworks/turner-wallis-allen-picturesque-views-in-england-and-wales-65617/10).
 
+### Frankreich
+
+- Paris Musées Collection (<https://www.parismuseescollections.paris.fr/fr>)
+
 ## Externe Kontakte & Anfragen 
 
 ### TB 1794:
