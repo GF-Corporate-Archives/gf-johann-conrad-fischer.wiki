@@ -87,6 +87,7 @@ Stoughton, Bradley. The Metallurgy of Iron and Steel. New York [etc.] : McGraw
 ### Frankreich
 
 - Paris Musées Collection (<https://www.parismuseescollections.paris.fr/fr>).
+- Vergue (<http://vergue.com/>)
 
 ## Externe Kontakte & Anfragen 
 
