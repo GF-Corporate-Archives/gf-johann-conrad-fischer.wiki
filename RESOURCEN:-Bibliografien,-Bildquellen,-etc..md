@@ -48,13 +48,20 @@ https://github.com/GF-Corporate-Archives/gf-johann-conrad-fischer/files/9462273/
    </tr>
    <tr>
       <td>Vergue</td>
-      <td>Creative  Commons  Zero</td>
+      <td>Domaine Publique</td>
       <td>
 
-https://github.com/GF-Corporate-Archives/gf-johann-conrad-fischer/files/9462273/bonnesutilisations_opencontent_parismusees_fr_en_es.pdf
+http://vergue.com/pages/faq-vergue
 
 </td>
-      <td></td>
+      <td> Est-il possible de reproduire et diffuser les images du site ?
+
+Oui *, toutes les photographies — hors plans et diagrammes portant mention explicite de notre copyright — sont du domaine public (leurs auteurs, connus ou inconnus, sont morts depuis très, très longtemps).
+
+Pour toute utilisation commerciale, il est cependant recommandé de vérifier auprès du propriétaire de la collection d’origine que l’œuvre et bel et bien libérée de tous éventuels droits exigibles. (Si la photographie est créditée “collection particulière”, veuillez nous contacter pour en savoir plus.)
+
+(*) Tous les contenus de ce site sont sous le régime de [Loi sur le droit d’auteur](http://laws-lois.justice.gc.ca/fra/lois/C-42/index.html) en vigueur au Canada. Les protections peuvent différer d’un pays à l’autre, il est de votre responsabilité de faire les vérifications nécessaires. Si vous avez un doute, vous pouvez toujours prendre contact, nous nous ferons un plaisir de vous renseigner.
+</td>
    </tr>
    <tr>
       <td>Tate Britain</td>
