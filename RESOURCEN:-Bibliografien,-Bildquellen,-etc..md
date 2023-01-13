@@ -47,6 +47,16 @@ https://github.com/GF-Corporate-Archives/gf-johann-conrad-fischer/files/9462273/
       <td></td>
    </tr>
    <tr>
+      <td>Vergue</td>
+      <td>Creative  Commons  Zero</td>
+      <td>
+
+https://github.com/GF-Corporate-Archives/gf-johann-conrad-fischer/files/9462273/bonnesutilisations_opencontent_parismusees_fr_en_es.pdf
+
+</td>
+      <td></td>
+   </tr>
+   <tr>
       <td>Tate Britain</td>
       <td>CC-BY-NC-ND 3.0 (Unported)</td>
       <td>
