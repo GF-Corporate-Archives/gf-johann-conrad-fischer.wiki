@@ -1,4 +1,4 @@
-## Publikationen und Websites
+## Publikationen und Websites nach Ort und Thema
 
 ### UK
 
@@ -19,6 +19,11 @@
 - Maps of Early Modern London [(Link)](https://mapoflondon.uvic.ca/).
 
 
+### Paris
+
+- Annuaire du commerce Didot-Bottin [(Link)](https://bnf.libguides.com/didot_bottin).
+
+
 ### Technikgeschichte
 
 - Otto Lueger (Hrsg.): Lexikon der gesamten Technik. 2. Auflage, 1904–1920. [(Link)](https://technik.de-academic.com/).
@@ -27,6 +32,8 @@
 ### Alte Karten
 
 - Old Maps Online [(Link)](https://www.oldmapsonline.org/).
+
+## Publikationen und Websites nach TB
 
 ### Tagebuch 1814
 
