@@ -198,7 +198,7 @@ Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifizi
 
 Im Attribut `target`wird geschrieben: `target="p_XX"`. 
 
-Für Querverweise in andere Tagebücher als `xml:id` der Dateiname der Tagebuch-xml-Datei verwenden.
+Für Querverweise in andere Tagebücher als `xml:id` den Dateinamen der Tagebuch-xml-Datei verwenden.
 
 
 ## Inhaltliche Angaben
