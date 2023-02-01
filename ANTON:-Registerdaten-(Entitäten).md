@@ -315,9 +315,9 @@ Bei den "Externen Links" in der Provider-Liste **"manual-input"** auswählen und
 
 ### Einträge im Feld "Beschreibung"
 
-Der Erste Satz wird wie in Enzyklopädien ohne Verb geschrieben und beinhaltet nur die wesentlichste Beschreibung des Ortes/Person/Schlagwort. Es folgt ein Absatz (in Markdown mit #) und alle weiteren Angaben. Diese können verschieden lang oder kurz sein (max. 150 Zeichen!), aber sollen eine Erklärung der Beziehung des Keywords mit Johann Conrad Fischer beinhalten. 
+Der Erste Satz wird wie in Enzyklopädien ohne Verb geschrieben und beinhaltet nur die wesentlichste Beschreibung des Ortes/Person/Schlagwort. Es folgt ein Absatz und alle weiteren Angaben. Diese können verschieden lang oder kurz sein (max. 150 Zeichen!), aber sollen eine Erklärung der Beziehung des Keywords mit Johann Conrad Fischer beinhalten. 
 
-Andere Namensformen oder Namen in anderen Sprachen kommen ans **Ende** der Beschreibung (hinter ein Rautensymbol #).
+Andere Namensformen oder Namen in anderen Sprachen kommen ans **Ende** der Beschreibung.
 
 Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgaben sind darauf anschliessend eingefügt. 
 
@@ -327,6 +327,12 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 - Brücken = Strasse, Eisenbahnlinie
 - Quartier, Stadtteil = Stadt, Dorf
 - Kleine u. Mittlere Inseln = Park, Flächen
+
+### Gegenseitige Verlinkung von Akteuren und Orten
+
+Bei gleichlautenden Fällen wie Deutsche Schule (als Körperschaft und als Ort): 
+In der Beschreibung als Separate Zeile: "Standort:[Link]" // "Organisation: [Link]"
+
 
 ### Sonderfälle Actors, Places, Keywords
 
@@ -338,13 +344,11 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 - Schlachten (Waterloo) = Als Ereignis in Keywords und (falls im Text vorkommend) als Schlachtfeld in Orte
 
 
-
 ### Bibliographische Angaben 
 
 Beispiele:
 
-- Arvid Baeckström: Kongl. Modellkammaren. Daedalus 1959, S. 55-72.
-- Barry Smith and Paul Skelton: "Paris Hotel" in DOVER KENT ARCHIVES [(Link)](http://www.dover-kent.com/Paris-Hotel.html) (Abgerufen: 23-05-2022)
+- Aerni, Agathon: Andreas Schalch. In: Schaffhauser Biographien Band IV (Schaffhauser Beiträge zur Geschichte 58/1981), S. 260–265. (e-periodica, Stand 31.01.2023)
 
 ### GeoNames
 
