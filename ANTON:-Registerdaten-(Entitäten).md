@@ -59,8 +59,8 @@ Referenzbeispiele:
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
-      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30)</td>
-      <td>Schaffhauser Biographien Band IV 58 (1981) S. 260-265. // Max Ruh: Die Briefe Johann Conrad Fischers an Heinrich Zschokke. In: Schaffhauser Beiträge zur Geschichte, 64 (1987), S. 23-54. // Johann Conrad Fischer: Tagebücher 1773-1854. Bearbeitet von Karl Schib. Schaffhausen 1951. Seite 5.</td>
+      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) ABER mit "Nachnahme, Vornahme"</td>
+      <td>Aerni, Agathon: Andreas Schalch. In: Schaffhauser Biographien Band IV (Schaffhauser Beiträge zur Geschichte 58/1981), S. 260–265. (e-periodica, Stand 31.01.2023)</td>
     </tr>
     <tr>
       <td>Geschichte intern</td>
@@ -154,8 +154,8 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über G
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
-      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
-      <td>Janelle Jenstad: Shoe Lane. In: Janelle Jenstad (Hg.). The Map of Early Modern London (Ed. 6.6). Victoria 2021. [mapoflondon.uvic.ca/edition/6.6/SHOE1.htm](https://mapoflondon.uvic.ca/edition/6.6/SHOE1.htm) [2021-10-26]</td>
+      <td>bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) ABER mit "Nachnahme, Vornahme" // inkl. Verlinkung</td>
+      <td>Aerni, Agathon: Andreas Schalch. In: Schaffhauser Biographien Band IV (Schaffhauser Beiträge zur Geschichte 58/1981), S. 260–265. (e-periodica, Stand 31.01.2023)</td>
     </tr>
     <tr>
       <td>Kommentar</td>
@@ -229,8 +229,8 @@ Referenzbeispiele:
     <tr>
       <td>Quellen</td>
       <td>bibliografische Angaben</td>
-      <td>Bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) // inkl. Verlinkung</td>
-      <td>Carl Wilhelm Scheele: "Om Brunsten, eller Magnesia, och dess Egenskaper" in Kongliga Vetenskaps Academiens Handlingar 1774: S. 89–116, 177–94. Permalink: [hathitrust.org](https://hdl.handle.net/2027/mdp.39015039452910)</td>
+      <td>Bibliografische Angaben, die nicht in den externen Links abgedeckt werden // Schreibweise wie im Bestand Publikationen (GFA 30) ABER mit "Nachnahme, Vorname" // inkl. Verlinkung</td>
+      <td>Aerni, Agathon: Andreas Schalch. In: Schaffhauser Biographien Band IV (Schaffhauser Beiträge zur Geschichte 58/1981), S. 260–265. (e-periodica, Stand 31.01.2023)</td>
     </tr>
     <tr>
       <td>Kommentar</td>
