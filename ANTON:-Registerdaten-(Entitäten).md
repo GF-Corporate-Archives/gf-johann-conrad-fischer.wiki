@@ -328,9 +328,9 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 - Quartier, Stadtteil = Stadt, Dorf
 - Kleine u. Mittlere Inseln = Park, Flächen
 
-### Gegenseitige Verlinkung von Akteuren und Orten
+### Gegenseitige Verlinkung von Gleichlautenden Akteuren und Orten
 
-Bei gleichlautenden Fällen wie Deutsche Schule (als Körperschaft und als Ort): 
+Bei Fällen wie Deutsche Schule Stockholm (existiert als Körperschaft und als Ort): 
 
 In der Beschreibung als Separate Zeile: "Standort:[Link]" // "Organisation: [Link]"
 
