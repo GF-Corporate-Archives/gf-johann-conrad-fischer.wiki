@@ -331,6 +331,7 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 ### Gegenseitige Verlinkung von Akteuren und Orten
 
 Bei gleichlautenden Fällen wie Deutsche Schule (als Körperschaft und als Ort): 
+
 In der Beschreibung als Separate Zeile: "Standort:[Link]" // "Organisation: [Link]"
 
 
