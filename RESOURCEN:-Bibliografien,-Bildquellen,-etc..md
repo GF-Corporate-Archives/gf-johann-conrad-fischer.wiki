@@ -94,5 +94,15 @@ https://artuk.org/about/images-and-copyright
 </td>
      <td>Review the copyright credit lines that are located underneath the image, as these indicate who manages the copyright (©) within the artwork, and the photographic rights within the image. The collection that owns the artwork may have more information on their own website about permitted uses and image licensing options.</td>
   </tr>
+   <tr>
+     <td>ceramica-ch</td>
+     <td>Je nach Bild verschieden</td>
+     <td>
+
+https://ceramica-ch.ch/copyright-und-zitierrichtlinien/
+
+</td>
+     <td>Die Nutzerinnen und Nutzer von CERAMICA CH sind berechtigt, die in CERAMICA CH gezeigten Fotos zu nichtkommerziellen privaten und wissenschaftlichen Zwecken zu verwenden.</td>
+  </tr>
   </tbody>
 </table>
