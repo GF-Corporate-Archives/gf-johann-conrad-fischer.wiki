@@ -332,7 +332,7 @@ Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgab
 
 Bei Fällen wie Deutsche Schule Stockholm (existiert als Körperschaft und als Ort): 
 
-In der Beschreibung als Separate Zeile: "Standort:[Link]" // "Organisation: [Link]"
+In der Beschreibung als Separate Zeile: "Standort: [Link]" // "Organisation: [Link]"
 
 
 ### Sonderfälle Actors, Places, Keywords
