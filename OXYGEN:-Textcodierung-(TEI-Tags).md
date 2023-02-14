@@ -180,6 +180,8 @@ Bezeichnet Anfang und Ende eines Personenverweises, wobei `ref="gfa-actors-x">` 
 
 Handelt es sich bei der Person um jemanden, den Fischer persönlich getroffen hat, dann mit Attribut `@type="met"`ergänzen.
 
+ACHTUNG: Actors des Typs "Körperschaft" werden mit `<orgName></orgName>`getaggd; Actors des Typs "Familie" werden mit `<persName></persName>` getaggd.
+
 **Sachverweis** 
  
 `<term ref="gfa-keywords-x"></term>`
