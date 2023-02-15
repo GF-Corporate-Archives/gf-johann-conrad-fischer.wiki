@@ -21,7 +21,11 @@ Vorgehensweise File-Management:
 
 ## Website-Demo
 
-[```https://demo.teipublisher.com/exist/apps/gf-tagebuecher/itinerary/reisetagebuch-01.xml?root=1.4.4.2```](https://demo.teipublisher.com/exist/apps/gf-tagebuecher/start.html)
+```https://gf.tei-publisher.com/start.html```
+
+
+(Alte Versionen:
+[```https://demo.teipublisher.com/exist/apps/gf-tagebuecher/itinerary/reisetagebuch-01.xml?root=1.4.4.2```](https://demo.teipublisher.com/exist/apps/gf-tagebuecher/start.html))
 
 
 
