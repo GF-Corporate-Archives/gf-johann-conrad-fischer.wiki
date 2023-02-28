@@ -194,11 +194,15 @@ Bezeichnet Anfang und Ende eines Sachverweises, wobei `ref="gfa-keywords-x">` di
 
 Bezeichnet Anfang und Ende eines Querverweises im Text, wobei `target="x"`das Objekt des Verweises identifiziert und auf eine `xml:id` verweist. 
 
-Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifiziert werden. Handelt es sich beispielsweise um einen Verweis auf eine Textstelle im selben Tagebuch, dann muss im `pb` der verwiesenen Tagebuchseite folgendes hinzugefügt werden: 
+Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifiziert werden. Handelt es sich beispielsweise um einen Verweis auf eine Textstelle im selben Tagebuch, dann muss im `pb` der verwiesenen Tagebuchseite oder in der `div` des entsprechenden Tages folgendes hinzugefügt werden: 
 
+Seiten:
 `xml:id="p_XX"`(XX=die Seitenzahl)
 
-Im Attribut `target`wird geschrieben: `target="p_XX"`. 
+Kapitel:
+`xml:id="d_XX_Y" (XX=Reisetag; y=Monat)
+
+Im Attribut `target`wird geschrieben: `target="p_XX"` oder `target="d_XX_Y". 
 
 Für Querverweise in andere Tagebücher als `xml:id` den Dateinamen der Tagebuch-xml-Datei verwenden.
 
