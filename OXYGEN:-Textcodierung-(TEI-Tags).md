@@ -200,7 +200,7 @@ Seiten:
 `xml:id="p_XX"`(XX=die Seitenzahl)
 
 Kapitel:
-`xml:id="d_XX_Y" (XX=Reisetag; y=Monat)
+`xml:id="d_XX_Y"` (XX=Reisetag; y=Monat)
 
 Im Attribut `target`wird geschrieben: `target="p_XX"` oder `target="d_XX_Y". 
 
