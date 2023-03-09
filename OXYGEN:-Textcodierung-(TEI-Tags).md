@@ -197,12 +197,12 @@ Bezeichnet Anfang und Ende eines Querverweises im Text, wobei `target="x"`das Ob
 Die "Addresse" des Querverweises muss im Text mit dem Attribut `xml:id`spezifiziert werden. Handelt es sich beispielsweise um einen Verweis auf eine Textstelle im selben Tagebuch, dann muss im `pb` der verwiesenen Tagebuchseite oder in der `div` des entsprechenden Tages folgendes hinzugefügt werden: 
 
 Seiten:
-`xml:id="TB[Y]_p_[XX]"`(Y=Tagebuchnummer (1-7); XX=die Seitenzahl)
+`xml:id="TB[Y]_p_[XX]"` (Y=Tagebuchnummer (1-7); XX=die Seitenzahl)
 
 Beispiel: `xml:id="TB2_p_20"`
 
 Kapitel:
-`xml:id="TB[Y]d_[XX]_[Z]"` (Y=Tagebuchnummer (1-7); XX=Reisetag; Z=Monat)
+`xml:id="TB[Y]_d_[XX]_[Z]"` (Y=Tagebuchnummer (1-7); XX=Reisetag; Z=Monat)
 
 Beispiel: `xml:id=TB2_d_27_8"`
 
