@@ -29,7 +29,7 @@ Wenn ein Datensatz eine Resource hat, deren provider "anton image" ist bzw. dess
 </bibl>
 ```
 
-JSON des AntonObject: `https://archives.georgfischer.com/api/objects/127170`  
-Direkte Abfrage des Bildes: `https://archives.georgfischer.com/objects/127170/media/first`
+JSON des AntonObject: https://archives.georgfischer.com/api/objects/127170  
+Direkte Abfrage des Bildes: https://archives.georgfischer.com/objects/127170/media
 
 
