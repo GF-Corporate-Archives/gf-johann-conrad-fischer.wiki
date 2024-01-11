@@ -180,6 +180,15 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über G
   </tbody>
 </table>
 
+### Sonderfälle und Sonderregeln Places
+
+- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen
+- Brücken = Strasse, Eisenbahnlinie
+- Quartier, Stadtteil = Stadt, Dorf
+- Kleine u. Mittlere Inseln = Park, Flächen
+- Falls die Koordinaten des Ortes nicht bekannt sind und geschätzt wurden, muss folgender Satz am Ende der Beschreibung ergänzt werden: "Hinweis zur Karte: Die Koordinaten des Standorts sind nicht bekannt. Für die Lokalisierung wurden sie aus dem Kontext abgeleitet." 
+
+
 ## Keywords/Terms
 
 Im Text und bei der ID "term":
