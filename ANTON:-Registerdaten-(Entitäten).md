@@ -29,7 +29,7 @@ Referenzbeispiele:
     <tr>
       <td>Akteurstyp</td>
       <td>Person oder Körperschaft</td>
-      <td>Auswahlliste</td>
+      <td>Alle Einträge müssen typisiert werden. Firmen und Organisationen als Körperschaften aufnehmen. Familien (z.B. Familie Gott) als Person aufnehmen.</td>
       <td>Person</td>
     </tr>
     <tr>
@@ -76,6 +76,14 @@ Referenzbeispiele:
     </tr>
   </tbody>
 </table>
+
+### Sonderfälle und Sonderregeln Actors 
+
+- Familien als Actors (z.B. Familie Gott) werden als Person typisiert.
+- Personen oder Gruppen als Nationalität bezeichnet (Araber, Türke) = Ortsschlagworte 
+- Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure
+- Gekrönte Häupter: Punkt nach der Nummer, und Klammer des Landes
+
 
 ## Places
 Im Text:
