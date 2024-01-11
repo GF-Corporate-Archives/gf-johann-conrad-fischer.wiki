@@ -189,8 +189,8 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen. Die Koordinaten 
 
 ### Sonderfälle und Sonderregeln Places
 
-- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen
-- Brücken = Strasse, Eisenbahnlinie
+- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen. 
+- Brücken, Tunnels = Strasse, Eisenbahnlinie
 - Quartier, Stadtteil = Stadt, Dorf
 - Kleine u. Mittlere Inseln = Park, Flächen
 - Fabriken, Geschäfte, etc.: Bei Orten mit verwandtem Registereintrag bei den Akteurinnen/Akteuren, soll am Ende der Beschreibung mit folgendem Satz darauf verwiesen und verlinkt werden: "Siehe Organisation: [Name Akteur](Link zu Eintrag)."  
