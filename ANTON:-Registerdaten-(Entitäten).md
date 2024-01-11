@@ -156,7 +156,7 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über G
     <tr>
       <td>Beschreibung</td>
       <td>Beschreibung von Ortstyp und Lokalisierung</td>
-      <td>v.a. relevant bei historischen Ort // Bei Orten mit dem Attribut `cert="0"`, nach Rautetaste anmerken: "Geolokalisierung rekonstruiert".</td>
+      <td>Siehe unten für Sonderregeln</td>
       <td>[Ort "Jugoslawien"] Ehemaliger Staat auf dem Balkan</td>
     </tr>
     <tr>
@@ -168,7 +168,7 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über G
     <tr>
       <td>Kommentar</td>
       <td>Vermerk "Reisetagebücher JCF, Tagebuch [xxxx]"</td>
-      <td>Bezug zu Onlineedition // Bei Orten mit dem Attribut `cert="0", hier den Link zum gewählten Koordinatenort auf Geonames</td>
+      <td>Bezug zu Onlineedition</td>
       <td>Reisetagebücher JCF, Tagebuch 1794</td>
     </tr>
     <tr>
@@ -186,7 +186,9 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über G
 - Brücken = Strasse, Eisenbahnlinie
 - Quartier, Stadtteil = Stadt, Dorf
 - Kleine u. Mittlere Inseln = Park, Flächen
-- Falls die Koordinaten des Ortes nicht bekannt sind und geschätzt wurden, muss folgender Satz am Ende der Beschreibung ergänzt werden: "Hinweis zur Karte: Die Koordinaten des Standorts sind nicht bekannt. Für die Lokalisierung wurden sie aus dem Kontext abgeleitet." 
+- Fabriken, Geschäfte, etc.: Bei Orten mit verwandtem Eintrag bei den Akteurinnen/Akteuren, soll dieser Eintrag am Ende der Beschreibung mit folgendem Satz verlinkt werden: "Siehe Organisation: [Name Akteur](Link zu Eintrag)."  
+- Falls die Koordinaten des Ortes nicht bekannt sind und geschätzt wurden, muss folgender Satz am Ende der Beschreibung ergänzt werden: "Hinweis zur Karte: Die Koordinaten des Standorts sind nicht bekannt. Für die Lokalisierung wurden sie aus dem Kontext abgeleitet."
+
 
 
 ## Keywords/Terms
