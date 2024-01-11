@@ -7,7 +7,7 @@ Folgende Inhalte/Referenzen werden in der Edition gekennzeichnet und mit Einträ
 
 Im Text:
 ```xml
-<persName ref="gfa-actors-7372"></persName>
+<persName ref="gfa-actors-7372">Christoph Jetzler</persName>
 ```
 Akteure (Personen und Körperschaften) werden standardisiert erfasst in der [Akteursliste](https://archives.georgfischer.com/actors) in Anton.
 
