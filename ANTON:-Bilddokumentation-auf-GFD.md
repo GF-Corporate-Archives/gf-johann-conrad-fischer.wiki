@@ -6,6 +6,7 @@ Bilder zu den Registerdaten (Akteuren, Orten, Keywords) werden auf der Archivdat
 - Bilder zu Personenschlagworten werden im Bestand GFD 1 erfasst.
 - Bilder zu Ortsschlagworten werden im Bestand GFD 2 erfasst.
 - Bilder zu Sachschlagworten werden im Bestand GFD 3 erfasst. 
+- Bilder aus den eigenen Beständen der Eisenbibliothek werden im Bestand GFD 4 erfasst.
 
 
 Referenzbeispiele:
