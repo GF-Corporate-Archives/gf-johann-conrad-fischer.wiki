@@ -100,7 +100,7 @@ Referenzbeispiele:
 * Thüringen ([ID 1481](https://archives.georgfischer.com/places/1481))
 
 WICHTIG: 
-ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über Geonames direkt, neu angelegt auf Geonames, oder direkt auf Anton (TBC).
+ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen. Die Koordinaten werden direkt auf Anton im Koordinaten-Feld eingetragen.
 
 <table>
   <thead>
@@ -171,6 +171,12 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen: Entweder über G
       <td>Vermerk "Reisetagebücher JCF, Tagebuch [xxxx]"</td>
       <td>Bezug zu Onlineedition</td>
       <td>Reisetagebücher JCF, Tagebuch 1794</td>
+    </tr>
+    <tr>
+      <td>Koordinaten</td>
+      <td>Koordinaten des Ortes als Dezimalgrad</td>
+      <td>Breitengrad vor Längengrad mit Leerschlag dazwischen</td>
+      <td>49.003268567188 8.398956087035</td>
     </tr>
     <tr>
       <td>externe Links</td>
