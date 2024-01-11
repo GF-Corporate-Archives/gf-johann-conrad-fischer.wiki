@@ -27,9 +27,9 @@ Referenzbeispiele:
   <tbody>
     <tr>
       <td>Titel</td>
-      <td>[Titel des Werks/Beschreibung des Bildes] ([Bildart] von [Author des Werks])</td>
+      <td>[Titel des Werks/Beschreibung des Bildes] ([Bildart] von [Author des Werks], [Jahr])</td>
       <td>Die Bildart soll möglichst allgemein gehalten werden: Portrait, Fotographie, Landkarte, Gemälde, etc.</td>
-      <td>Leonhard Euler (Portrait von Emmanuel Handmann)</td>
+      <td>Leonhard Euler (Portrait von Emmanuel Handmann, 1753)</td>
     </tr>
     <tr>
       <td>Laufzeit</td>
@@ -63,7 +63,7 @@ Referenzbeispiele:
     </tr>
     <tr>
       <td>Form und Inhalt</td>
-      <td>Beschreibung des Werks im Format [Werksbeschreibung], [Entstehungsdatum] // Maler: [Author des Werks] // Standort: [Institution und wo vorhanden Inventar-Nr.] </td>
+      <td>Beschreibung des Werks im Format [Werksbeschreibung], [Entstehungsdatum] // Maler: [Author des Werks] // Standort: [Institution und wo vorhanden Inventar-Nr.] // Medium: [Bibliographische Angabe der Publikation falls das Bild aus einem Druckwerk stammt] </td>
       <td> Beim Author ersetzen "Maler" für "Fotograph", "Bildhauer" etc. Wenn Künstler und Standort nicht bekannt, dann ausgeschrieben "unbekannt".</td>
       <td>Portrait von Leonhard Euler, 1753 // Maler: Emmanuel Handmann // Standort: Kunstmuseum Basel, Inv. 276</td>
     </tr>
