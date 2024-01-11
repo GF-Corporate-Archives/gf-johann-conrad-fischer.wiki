@@ -83,7 +83,7 @@ Referenzbeispiele:
 - Personen oder Gruppen als Nationalität bezeichnet (Araber, Türke) = Ortsschlagworte.
 - Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure.
 - Monarchen: Punkt nach der Nummer, und Land in Klammern. **Beispiel:** "Louis-Philippe I. (Frankreich)".
-- Betriebe, Organisationen, Institutionen, etc.: Bei Akteurinnen/Akteuren mit verwandtem Registereintrag bei den Orten, soll am Ende der Beschreibung mit folgendem Satz darauf verwiesen und verlinkt werden: "Siehe Standort: [Name Ort](Link zu Eintrag)."
+- Betriebe, Organisationen, Institutionen, etc.: Bei Akteurinnen/Akteuren mit gleichlautendem oder verwandtem Registereintrag bei den Orten, soll am Ende der Beschreibung mit folgendem Satz darauf verwiesen und verlinkt werden: "Siehe Standort: [Name Ort](Link zu Eintrag)."
 
 
 ## Places
@@ -189,11 +189,12 @@ ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen. Die Koordinaten 
 
 ### Sonderfälle und Sonderregeln Places
 
-- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen. 
-- Brücken, Tunnels = Strasse, Eisenbahnlinie
-- Quartier, Stadtteil = Stadt, Dorf
-- Kleine u. Mittlere Inseln = Park, Flächen
-- Fabriken, Geschäfte, etc.: Bei Orten mit verwandtem Registereintrag bei den Akteurinnen/Akteuren, soll am Ende der Beschreibung mit folgendem Satz darauf verwiesen und verlinkt werden: "Siehe Organisation: [Name Akteur](Link zu Eintrag)."  
+- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen.
+- Brücken, Tunnels = Strasse, Eisenbahnlinie.
+- Quartier, Stadtteil = Stadt, Dorf.
+- Kleine u. Mittlere Inseln = Park, Flächen.
+- Ehemalige Gebietskörperschaften (Grossherzogum Baden, DDR, Polen-Litauen) werden als Orte erfasst.
+- Fabriken, Geschäfte, etc.: Bei Orten mit gleichlautendem oder verwandtem Registereintrag bei den Akteurinnen/Akteuren, soll am Ende der Beschreibung mit folgendem Satz darauf verwiesen und verlinkt werden: "Siehe Organisation: [Name Akteur](Link zu Eintrag)."  
 - Falls die Koordinaten des Ortes nicht bekannt sind und geschätzt wurden, muss folgender Satz am Ende der Beschreibung ergänzt werden: "Hinweis zur Karte: Die Koordinaten des Standorts sind nicht bekannt. Für die Lokalisierung wurden sie aus dem Kontext abgeleitet."
 
 
@@ -346,19 +347,6 @@ Der Erste Satz wird wie in Enzyklopädien ohne Verb geschrieben und beinhaltet n
 Andere Namensformen oder Namen in anderen Sprachen kommen ans **Ende** der Beschreibung.
 
 Publikationen sind kursiv gesetzt und allfällige Verknüpfungen zu Onlineausgaben sind darauf anschliessend eingefügt. 
-
-### Spezialfälle bei der Ortstypisierung
-
-- Berkwerke, Minen, Steinbrüche, Geologische Erscheinungen (Ölquellen, Geysire) = Berg, Hügel, Felsen
-- Brücken = Strasse, Eisenbahnlinie
-- Quartier, Stadtteil = Stadt, Dorf
-- Kleine u. Mittlere Inseln = Park, Flächen
-
-### Gegenseitige Verlinkung von Gleichlautenden Akteuren und Orten
-
-Bei Fällen wie Deutsche Schule Stockholm (existiert als Körperschaft und als Ort): 
-
-In der Beschreibung als Separate Zeile: "Standort: [Link]" // "Organisation: [Link]"
 
 
 ### Sonderfälle Actors, Places, Keywords
