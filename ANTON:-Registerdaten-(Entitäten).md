@@ -82,7 +82,7 @@ Referenzbeispiele:
 - Familien als Actors (z.B. Familie Gott) werden als Person typisiert.
 - Personen oder Gruppen als Nationalität bezeichnet (Araber, Türke) = Ortsschlagworte 
 - Fiktive Personen und Gottheiten (Anubis, Prometheus, Harry Potter) = Akteure
-- Gekrönte Häupter: Punkt nach der Nummer, und Klammer des Landes
+- Monarchen: Punkt nach der Nummer, und Land in Klammern. *Beispiel:* Louis-Philippe I. (Frankreich)
 
 
 ## Places
