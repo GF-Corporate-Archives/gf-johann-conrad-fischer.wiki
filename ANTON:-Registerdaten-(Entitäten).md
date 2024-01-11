@@ -100,7 +100,7 @@ Referenzbeispiele:
 * Thüringen ([ID 1481](https://archives.georgfischer.com/places/1481))
 
 WICHTIG: 
-ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen. Die Koordinaten werden direkt auf Anton im Koordinaten-Feld eingetragen.
+ALLE Orte auf dem Itinerar müssen über Koordinaten verfügen. Die Koordinaten werden direkt auf Anton im Koordinaten-Feld erfasst.
 
 <table>
   <thead>
